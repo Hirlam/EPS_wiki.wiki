@@ -1,4 +1,4 @@
-### Some header
+### Introduction
 
 A special setup/experiment has been created to speed up the SPP parameter tests. Only SPP perturbations are on, everything else is the same between the members (also the boundaries). This is to test and tune the individual SPP parameters. The control (for the two chosen periods and the MetCoOpB domain) have been run beforehand, and this special setup uses this control and only run the members, with no need for running assimilation and only running the 12 UTC cycle, which speeds up considerably. Note that in config_exp.h you should have USE_ARCUS=yes, even though ARCUS is not actually used (so you don't need to have access to ARCUS to be able to use this setup). The boundary data is stored on hpcperm and the experiment is set up to read these for the two periods. 
 
