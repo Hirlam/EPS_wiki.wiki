@@ -1,7 +1,7 @@
-**SPP planning meeting 17 February 2023**
+### **SPP planning meeting 17 February 2023**
 Notes can be found here:
 https://docs.google.com/document/d/1xomZ44NufcwhjH_NOFlKvkUQIh9zRaWFEIvk0JL3u30/edit?usp=sharing
 
-**EPS planning meeting 16 January 2023**
+### **EPS planning meeting 16 January 2023**
 Notes can be found here:
 https://docs.google.com/document/d/1gWe4OgRI8idKb6CAr0bd8Ppj0-wok31ZWu5UnfGlln4/edit?usp=sharing
