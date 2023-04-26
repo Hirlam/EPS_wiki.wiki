@@ -7,7 +7,7 @@ The two periods are as mentioned in "Test periods": 7-21 July 2022 and 14-28 Feb
 Step-by-step to set up the experiment in your hm_home catalog:
 
 1. copy experiment ~hlam/hm_home/child_exp_dev_CY46h1_eps to your hm_home catalog and give it an appropriate name: cp -R ~hlam/hm_home/child_exp_dev_CY46h1_eps/* my_exp/.
-2. In ecf/config_exp.h set appropiate PAREXPUSER (this is the user ID of the one that ran the corresponding control run). It is fai for 7-21 July 2022 and snh for 14-28 February 2023. 
+2. In ecf/config_exp.h set appropiate PAREXPUSER (this is the user ID of the one that ran the corresponding control run). It is fai for 7-21 July 2022 and snh for 14-28 February 2023. Start your experiment from 12UTC.
 3. Do your experiment specific SPP changes in nam/harmonie_namelists.pm
 4. Start your experiment with "start" (we do a cold start for this type of experiments)
 
