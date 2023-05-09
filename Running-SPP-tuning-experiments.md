@@ -13,6 +13,8 @@ Step-by-step to set up the experiment in your hm_home catalog:
 
 See "Parameters to test" for the parameters we would like to have tuned, and add your name next to the one you chose to work with. We have some cy43 results to build on: https://hirlam.org/trac/wiki/HarmonieSystemDocumentation/EPS/Explist_SPP_cy43
 
+For verification you might want to include the control member. The vfld files for the control for the two periods are here: /ec/res4/scratch/fai/vfld/control_dev_CY46h1_eps
+
 ### Test periods
 
 Test periods (suggested by Karl-Ivar):
