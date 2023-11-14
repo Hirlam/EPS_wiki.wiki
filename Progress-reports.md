@@ -1,3 +1,5 @@
+### Progress report November 2023
+https://docs.google.com/document/d/1DRByAVuennvIQeqYirnLbj6QClvLkWQig78FRuE8zjM/edit?usp=sharing
 ### Progress report September 2023
 https://docs.google.com/document/d/1zxBSr-JH5J5QbTOs-Mgz8Z0L4_mcMK7yc8TDmD7jgC8/edit?usp=sharing
 ### Progress report June 2023
