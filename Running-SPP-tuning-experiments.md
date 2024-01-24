@@ -6,14 +6,13 @@ The two periods are as mentioned in "Test periods": 7-21 July 2022 and 14-28 Feb
 
 Step-by-step to set up the experiment in your hm_home catalog:
 
-1. copy experiment ~hlam/hm_home/child_exp_dev_CY46h1_eps to your hm_home catalog and give it an appropriate name: cp -R ~hlam/hm_home/child_exp_dev_CY46h1_eps/* my_exp/.
-2. In ecf/config_exp.h set appropiate PAREXPUSER (this is the user ID of the one that ran the corresponding control run). It is fai for 7-21 July 2022 and snh for 14-28 February 2023. Start your experiment from 12UTC.
-3. Do your experiment specific SPP changes in nam/harmonie_namelists.pm
-4. Start your experiment with "start" (we do a cold start for this type of experiments)
+1. copy experiment ~fai/hm_home/spp_tuning to your hm_home catalog and give it an appropriate name: cp -R ~fai/hm_home/spp_tuning/* my_exp/.
+2. Do your experiment specific SPP changes in nam/harmonie_namelists.pm
+3. Start your experiment with "start" (we do a cold start for this type of experiments). Start your experiment from 12UTC.
 
 See "Parameters to test" for the parameters we would like to have tuned, and add your name next to the one you chose to work with. We have some cy43 results to build on: https://hirlam.org/trac/wiki/HarmonieSystemDocumentation/EPS/Explist_SPP_cy43
 
-For verification you might want to include the control member. The vfld files for the control for the two periods are here: /ec/res4/scratch/fai/vfld/control_dev_CY46h1_eps
+For verification you might want to include the control member. The vfld files for the control will be stored here ... (to be done!)
 
 ### Test periods
 
