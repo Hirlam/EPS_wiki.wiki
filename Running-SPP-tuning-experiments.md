@@ -44,6 +44,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P16:`LPERT_RZNUC`               | `RZNUC`                     | |
 |P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | |
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | |
+|P19:`LPERT_SLWIND`| `V(M)` | |
 
 Suggestions for settings for P15-P18:
 | Perturbation    | Det. value    | CMPERT | Distribution |
