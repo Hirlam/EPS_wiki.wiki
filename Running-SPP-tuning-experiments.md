@@ -30,7 +30,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations |
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka doing extra diagnostics| 
-|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            | |
+|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka |
 |P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             |  |
 |P8: `LPERT_RADGR`                | `RADGR`                    | |
 |P9: `LPERT_RADSN`                | `RADSN`                     | |
