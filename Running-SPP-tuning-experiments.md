@@ -14,7 +14,11 @@ See "Parameters to test" for the parameters we would like to have tuned, and add
 
 ### Verification
 
-For verification you might want to include the control member. The vfld files for the control are here: ec:/fai/harmonie/spp_tuning_ref/vfld
+For verification you might want to include the control member. The vfld files can be found here: /hpcperm/fai/vfld_control_spp_tuning_fix_SP
+
+
+
+The vfld files for the control are here: ec:/fai/harmonie/spp_tuning_ref/vfld
 (only need to extract the control member, so vfld*mbr000*)
 
 ### Test periods
