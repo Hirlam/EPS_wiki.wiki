@@ -1,12 +1,12 @@
 ### Introduction
 
-A special setup/experiment has been created to speed up the SPP parameter tests. Only SPP perturbations are on, everything else is the same between the members (also the boundaries). This is to test and tune the individual SPP parameters. The control (for the two chosen periods and the MetCoOpB domain) have been run beforehand, and this special setup uses this control and only run the members, with no need for running assimilation and only running the 12 UTC cycle, which speeds up considerably. Note that in config_exp.h you should have USE_ARCUS=yes, even though ARCUS is not actually used (so you don't need to have access to ARCUS to be able to use this setup). The boundary data is stored on hpcperm and the experiment is set up to read these for the two periods. 
+A special setup/experiment has been created to speed up the SPP parameter tests. It runs in single precision. Only SPP perturbations are on, everything else is the same between the members (also the boundaries). This is to test and tune the individual SPP parameters. The control (for the two chosen periods and the MetCoOpB domain) have been run beforehand, and this special setup uses this control and only run the members, with no need for running assimilation and only running the 12 UTC cycle, which speeds up considerably. Note that in config_exp.h you should have USE_ARCUS=yes, even though ARCUS is not actually used (so you don't need to have access to ARCUS to be able to use this setup). The boundary data is stored on hpcperm and the experiment is set up to read these for the two periods. 
 
 The two periods are as mentioned in "Test periods": 7-21 July 2022 and 14-28 February 2023. 
 
 Step-by-step to set up the experiment in your hm_home catalog:
 
-1. copy experiment ~fai/hm_home/spp_tuning to your hm_home catalog and give it an appropriate name: cp -R ~fai/hm_home/spp_tuning/* my_exp/.
+1. copy experiment ~fai/hm_home/spp_tuning_fix_SP to your hm_home catalog and give it an appropriate name: cp -R ~fai/hm_home/spp_tuning_fix_SP/* my_exp/.
 2. Do your experiment specific SPP changes in nam/harmonie_namelists.pm
 3. Start your experiment with "start" (we do a cold start for this type of experiments). Start your experiment from 12UTC.
 
@@ -16,10 +16,7 @@ See "Parameters to test" for the parameters we would like to have tuned, and add
 
 For verification you might want to include the control member. The vfld files can be found here: /hpcperm/fai/vfld_control_spp_tuning_fix_SP
 
-
-
-The vfld files for the control are here: ec:/fai/harmonie/spp_tuning_ref/vfld
-(only need to extract the control member, so vfld*mbr000*)
+(They come from the experiment spp_tuning_ref_fix_SP and are renamed)
 
 ### Test periods
 
