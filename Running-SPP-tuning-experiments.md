@@ -31,26 +31,26 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 
 ### Parameters to test
 
-| Perturbation    | Perturbs    | Action |
+| Perturbation    | Perturbs    | Action | Recommended settings |
 | :-----------    | :----------- | :----------- |
-|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations |
-|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations |
-|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | 
-|P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka doing extra diagnostics| 
-|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka |
-|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             |  |
-|P8: `LPERT_RADGR`                | `RADGR`                    | |
-|P9: `LPERT_RADSN`                | `RADSN`                     | |
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | |
-|P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations |
-|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations |
-|(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )|
-|(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )|
-|P15:`LPERT_ALPHA`                | `ALPHA`                      | |
-|P16:`LPERT_RZNUC`               | `RZNUC`                     | |
-|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | |
-|P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | |
-|P19:`LPERT_SLWIND`| `V(M)` | |
+|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | |
+|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | |
+|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | |
+|P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka doing extra diagnostics| |
+|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka | |
+|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             |  | |
+|P8: `LPERT_RADGR`                | `RADGR`                    | | |
+|P9: `LPERT_RADSN`                | `RADSN`                     | | |
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | | |
+|P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | |
+|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | |
+|(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| |
+|(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| |
+|P15:`LPERT_ALPHA`                | `ALPHA`                      | | |
+|P16:`LPERT_RZNUC`               | `RZNUC`                     | | |
+|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | | |
+|P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | | |
+|P19:`LPERT_SLWIND`| `V(M)` | | |
 
 Suggestions for settings for P15-P18:
 | Perturbation    | Det. value    | CMPERT | Distribution |
