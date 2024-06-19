@@ -63,6 +63,6 @@ Suggestions for settings for P15-P18:
 SPP perturbations in development phase (not in repository):
 | Perturbation | Det. value | Description | Responsible |
 | :-----------    | :----------- | :----------- | :------------ |
-| P20: `LPERT_VTERM`  | 842 (XCR),  5.1 (XCS), 124 (XCG) | fall velocities of rain,snow and graupel (XCR, XCS, XCG) | Sibbo | 
-| P21: `LPERT_RZNUC2` |         |  | Inger-Lise |
-| P22: `LPERT_ALPHA2` |         |  | Inger-Lise |
+| P20: `LPERT_VTERM`  | 842 (XCR),  5.1 (XCS), 124 (XCG) | fall velocities of rain, snow and graupel (XCR, XCS, XCG) | Sibbo | 
+| P21: `LPERT_RZNUC2` |    1     | parameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over sea | Inger-Lise |
+| P22: `LPERT_ALPHA2` |     1    | arameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over land | Inger-Lise |
