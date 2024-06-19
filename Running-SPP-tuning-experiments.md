@@ -59,3 +59,10 @@ Suggestions for settings for P15-P18:
 |P16:`LPERT_RZNUC`                |  3     | 0.6 | log-normal (mean)   |
 |P17:`LPERT_RZMFDRY`           |  1     | 0.8  | log-normal (mean)    |
 |P18:`LPERT_RZMBCLOSURE` |  0.35| 1.5 | log-normal (mean)    |
+
+SPP perturbations in development phase (not in repository):
+| Perturbation | Det. value | Description | Responsible |
+| :-----------    | :----------- | :----------- | :------------ |
+| P20: `LPERT_VTERM`  | 842 (XCR),  5.1 (XCS), 124 (XCG) | fall velocities of rain,snow and graupel (XCR, XCS, XCG) | Sibbo | 
+| P21: `LPERT_RZNUC2` |         |  | Inger-Lise |
+| P22: `LPERT_ALPHA2` |         |  | Inger-Lise |
