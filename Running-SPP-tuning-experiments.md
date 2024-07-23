@@ -46,11 +46,11 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | |
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| |
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| |
-|P15:`LPERT_ALPHA`                | `ALPHA`                      | | |
-|P16:`LPERT_RZNUC`               | `RZNUC`                     | | |
+|P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| |
+|P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| |
 |P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | | |
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | | |
-|P19:`LPERT_SLWIND`| `V(M)` | | |
+|P19:`LPERT_SLWIND`| `V(M)` | Sverre/Inger-Lise| |
 
 Suggestions for settings for P15-P18:
 | Perturbation    | Det. value    | CMPERT | Distribution |
@@ -65,4 +65,4 @@ SPP perturbations in development phase (not in repository):
 | :-----------    | :----------- | :----------- | :------------ |
 | P20: `LPERT_VTERM`  | 842 (XCR),  5.1 (XCS), 124 (XCG) | fall velocities of rain, snow and graupel (XCR, XCS, XCG) | Sibbo | 
 | P21: `LPERT_RZNUC2` |    1     | parameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over sea | Inger-Lise |
-| P22: `LPERT_ALPHA2` |     1    | arameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over land | Inger-Lise |
+| P22: `LPERT_ALPHA2` |     1    | parameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over land | Inger-Lise |
