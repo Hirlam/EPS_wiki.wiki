@@ -18,7 +18,7 @@ For verification you might want to include the control member. The vfld files ca
 
 (They come from the experiment spp_tuning_ref_fix_SP and are renamed)
 
-Observations in sqlite format are here: /hpcperm/fai/OBSTABLE
+Observations in sqlite format are here: **/hpcperm/fai/OBSTABLE**
 
 
 ### Test periods
