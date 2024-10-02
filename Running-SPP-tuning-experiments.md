@@ -14,11 +14,11 @@ See "Parameters to test" for the parameters we would like to have tuned, and add
 
 ### Verification
 
-For verification you might want to include the control member. The vfld files can be found here: /hpcperm/fai/vfld_control_spp_tuning_fix_SP 
+For verification you might want to include the **control member**. The vfld files can be found here: **/hpcperm/fai/vfld_control_spp_tuning_fix_SP **
 
 (They come from the experiment spp_tuning_ref_fix_SP and are renamed)
 
-Observations in sqlite format are here: **/hpcperm/fai/OBSTABLE**
+**Observations** in sqlite format are here: **/hpcperm/fai/OBSTABLE**
 
 
 ### Test periods
