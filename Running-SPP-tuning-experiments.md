@@ -48,7 +48,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| |
 |P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| |
 |P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| |
-|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8, CMPERT2=1.2, TAU_XLCOR=10800s_50000m |
+|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean and uniform), CMPERT2=1.2 (logmean), TAU_XLCOR=10800s_50000m (logmean) |
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | |
 |P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise| |
 
