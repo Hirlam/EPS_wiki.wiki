@@ -1,3 +1,5 @@
+### Progress report November 2024
+https://docs.google.com/document/d/1EoBP-gE5E--3yqWNMSQ23jNJLNF4UW34LqMZOWxob5U/edit?usp=sharing
 ### Progress report September 2024
 https://docs.google.com/document/d/1NwJF7Ei1SI0s7TUI7UfztFSd351xabBtWjepNDdy6hw/edit?usp=sharing
 ### Progress report June 2024
