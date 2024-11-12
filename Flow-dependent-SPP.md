@@ -16,6 +16,7 @@ The performance of the flow dependent scheme for HARMONIE-AROME still has to be 
 
 
 ### Parameters to test
+(See more on: https://github.com/Hirlam/Harmonie/blob/dev-CY46h1/nam/harmonie_namelists.pm)
 
 | Perturbation    | Perturbs    | Action | CMPERT | CLIP|
 | :-----------    | :----------- | :----------- |:----------- |:---------|
