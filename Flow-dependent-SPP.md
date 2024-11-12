@@ -17,23 +17,23 @@ The performance of the flow dependent scheme for HARMONIE-AROME still has to be 
 
 ### Parameters to test
 
-| Perturbation    | Perturbs    | Action | Recommended settings |
-| :-----------    | :----------- | :----------- |:----------- |
-|P1: `LPERT_PSIGQSAT`       | `VSIGQSAT`             | Karoliina| 0.6|
-|P3: `LPERT_CLDDPTHDP`      | `RFRMIN(20)`           |          | 0.6|
-|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`           |          | 1.2|
-|P5: `LPERT_ICENU`          | `RFRMIN(9)`            |Karoliina | 0.1|
-|P6: `LPERT_KGN_ACON`       | `RFRMIN(10)`           |Karoliina | 0.1|
-|P7: `LPERT_KGN_SBGR`       | `RFRMIN(11)`           |          | 0.1|
-|P8: `LPERT_RADGR`          | `RADGR`                |          | |
-|P9: `LPERT_RADSN`          | `RADSN`                |          | |
-|P10:`LPERT_RFAC_TWOC`      | `RFAC_TWO_COEF`        |          | |
-|P11:`LPERT_RZC_H`          | `RZC_H`                |          | |
-|P12:`LPERT_RZL_INF`        | `RZL_INF`              |          | |
-|(P13:`LPERT_RSWINHF`       | `RSWINHF`              |          | |
-|(P14:`LPERT_RLWINHF`       | `RLWINHF`              |          | |
-|P15:`LPERT_ALPHA`          | `ALPHA`                |          | |
-|P16:`LPERT_RZNUC`          | `RZNUC`                |          | |
-|P17:`LPERT_RZMFDRY`        | `RZMFDRY`              |          | |
-|P18:`LPERT_RZMBCLOSURE`    | `RZMBCLOSURE`          |          | |
-|P19:`LPERT_SLWIND`         | `V(M)`                 |          | |
+| Perturbation    | Perturbs    | Action | CMPERT | CLIP|
+| :-----------    | :----------- | :----------- |:----------- |:---------|
+|P1: `LPERT_PSIGQSAT`       | `VSIGQSAT`             | Karoliina| 0.6|-| 
+|P3: `LPERT_CLDDPTHDP`      | `RFRMIN(20)`           |          | 0.6|-|
+|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`           |          | 1.2|0.,5|
+|P5: `LPERT_ICENU`          | `RFRMIN(9)`            |Karoliina | 0.1|-|
+|P6: `LPERT_KGN_ACON`       | `RFRMIN(10)`           |Karoliina | 0.1|-|
+|P7: `LPERT_KGN_SBGR`       | `RFRMIN(11)`           |          | 0.1|0.,1.|
+|P8: `LPERT_RADGR`          | `RADGR`                |          | ||
+|P9: `LPERT_RADSN`          | `RADSN`                |          | ||
+|P10:`LPERT_RFAC_TWOC`      | `RFAC_TWO_COEF`        |          | ||
+|P11:`LPERT_RZC_H`          | `RZC_H`                |          | 1.05|0.,5|
+|P12:`LPERT_RZL_INF`        | `RZL_INF`              |          | ||
+|(P13:`LPERT_RSWINHF`       | `RSWINHF`              |          | ||
+|(P14:`LPERT_RLWINHF`       | `RLWINHF`              |          | ||
+|P15:`LPERT_ALPHA`          | `ALPHA`                |          | ||
+|P16:`LPERT_RZNUC`          | `RZNUC`                |          | ||
+|P17:`LPERT_RZMFDRY`        | `RZMFDRY`              |          | ||
+|P18:`LPERT_RZMBCLOSURE`    | `RZMBCLOSURE`          |          | ||
+|P19:`LPERT_SLWIND`         | `V(M)`                 |          | ||
