@@ -14,6 +14,13 @@ The performance of the flow dependent scheme for HARMONIE-AROME still has to be 
 * Endi Keresturi, 2023: Flow dependent SPP perturbations for C-LAEF. Report on stay at GeoSphere Austria, 09/10~03/11, 2023, Vienna, Austria, https://www.rclace.eu/media/files/Predictability/2023/LACEstay2023_Endi_Keresturi_report.pdf
 
 
+### Model
+Version in use:
+https://github.com/uandrae/Harmonie/tree/dev-CY46h1_spp_tuning_fd
+
+From ecf/config_exp.h set SPP_FLOWD = yes.
+From nam/harmonie_namelists.pm set SPPNAM-parameters.
+
 
 ### Parameters to test
 (See more on: https://github.com/Hirlam/Harmonie/blob/dev-CY46h1/nam/harmonie_namelists.pm)
