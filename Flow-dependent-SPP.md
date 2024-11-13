@@ -21,6 +21,9 @@ https://github.com/uandrae/Harmonie/tree/dev-CY46h1_spp_tuning_fd
 From ecf/config_exp.h set SPP_FLOWD = yes.
 From nam/harmonie_namelists.pm set SPPNAM-parameters.
 
+### Verification
+OBSTABLE: 
+Reference runs: 
 
 ### Parameters to test
 (See more on: https://github.com/Hirlam/Harmonie/blob/dev-CY46h1/nam/harmonie_namelists.pm)
