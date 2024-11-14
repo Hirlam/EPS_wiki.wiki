@@ -18,16 +18,15 @@ The performance of the flow dependent scheme for HARMONIE-AROME still has to be 
 Version in use:
 https://github.com/uandrae/Harmonie/tree/dev-CY46h1_spp_tuning_fd
 
-From ecf/config_exp.h set SPP_FLOWD = yes.
+From **ecf/config_exp.h** set **SPP_FLOWD = yes**.
 
-From nam/harmonie_namelists.pm set SPPNAM-parameters.
+From **nam/harmonie_namelists.pm** set **SPPNAM-parameters**.
 
 ### Verification
-For verification you might want to include the control member. The vfld files can be found here: /hpcperm/fai/vfld_control_spp_tuning_fix_SP
+For verification you might want to include the control member (remember to rename the files)
+The vfld files can be found here: **/hpcperm/fai/vfld_control_spp_tuning_fix_SP** 
 
-(They come from the experiment spp_tuning_ref_fix_SP and are renamed)
-
-Observations in sqlite format are here: /hpcperm/fai/OBSTABLE
+Observations in sqlite format are here: **/hpcperm/fai/OBSTABLE**
 
 ### Parameters to test
 (See more on: https://github.com/Hirlam/Harmonie/blob/dev-CY46h1/nam/harmonie_namelists.pm)
