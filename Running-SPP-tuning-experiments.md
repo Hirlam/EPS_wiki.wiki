@@ -41,7 +41,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             |  | |
 |P8: `LPERT_RADGR`                | `RADGR`                    | | |
 |P9: `LPERT_RADSN`                | `RADSN`                     | | |
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | | |
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | |
 |P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | |
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | |
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| |
