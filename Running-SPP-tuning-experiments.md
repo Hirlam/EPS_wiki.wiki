@@ -38,10 +38,10 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | |
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| |
 |P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | |
-|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             |  | |
+|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|
 |P8: `LPERT_RADGR`                | `RADGR`                    | | |
 |P9: `LPERT_RADSN`                | `RADSN`                     | | |
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | |
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|
 |P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | |
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | |
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| |
