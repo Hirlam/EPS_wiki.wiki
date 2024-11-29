@@ -29,9 +29,7 @@ The vfld files can be found here: **/hpcperm/fai/vfld_control_spp_tuning_fix_SP*
 Observations in sqlite format are here: **/hpcperm/fai/OBSTABLE**
 
 ### Tuning the weighting
-The default max value is set to 3.
-
-[src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-5737efe402458717d7ffb86a3516361eae8b2609cc78ada961bee159f47c488a)
+The default max value is set to 3. ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-5737efe402458717d7ffb86a3516361eae8b2609cc78ada961bee159f47c488a))
 
 `    ! Weights above 3, set to 3`
 
