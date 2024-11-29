@@ -29,13 +29,15 @@ The vfld files can be found here: **/hpcperm/fai/vfld_control_spp_tuning_fix_SP*
 Observations in sqlite format are here: **/hpcperm/fai/OBSTABLE**
 
 ### Tuning the weighting
-The default max value is set to 3. ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-5737efe402458717d7ffb86a3516361eae8b2609cc78ada961bee159f47c488a))
+The default max value of Flow dependent pattern is set to 3: ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-5737efe402458717d7ffb86a3516361eae8b2609cc78ada961bee159f47c488a))
 
 `    ! Weights above 3, set to 3`
 
 `    WHERE (ZSPP_WEIGHTS(:) > 3.0_JPRB) ZSPP_WEIGHTS(:) = 3.0_JPRB`
 
 `    CALL SET_SPP_WEIGHTS(ZSPP_ALL%YSPP_CLOUD_WEIGHTS,KIDIA,KFDIA,ZSPP_WEIGHTS)`
+
+The patterns are applied in following order: (https://github.com/Hirlam/Harmonie/pull/1107/files#diff-8b1ff30805f5b6df54b1f8043dc6a19c9c95843400217d135df387aca77849e0)
 
 
 
