@@ -39,6 +39,8 @@ The default max value of Flow dependent pattern is set to 3: ([src/arpifs/phys_d
 
 The patterns are applied in following order: ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-8b1ff30805f5b6df54b1f8043dc6a19c9c95843400217d135df387aca77849e0))
 
+https://github.com/Hirlam/Harmonie/pull/1107/files#:~:text=ZPATTERN(JK)%20%3D%20TSPP%25PGP2DSPP(JK)*TSPP%25FD_WEIGHTS(JK)
+
 
 ### Parameters to test
 (See more on: https://github.com/Hirlam/Harmonie/blob/dev-CY46h1/nam/harmonie_namelists.pm)
