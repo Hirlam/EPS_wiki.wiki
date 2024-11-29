@@ -39,8 +39,8 @@ The default max value of Flow dependent pattern is set to 3: ([src/arpifs/phys_d
 
 The patterns are applied in following order: ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-8b1ff30805f5b6df54b1f8043dc6a19c9c95843400217d135df387aca77849e0))
 
-` ! Apply perturbation
-ZPATTERN(JK) = TSPP%PGP2DSPP(JK)*TSPP%FD_WEIGHTS(JK)`
+` > ! Apply perturbation
+> ZPATTERN(JK) = TSPP%PGP2DSPP(JK)*TSPP%FD_WEIGHTS(JK)`
 
 At the moment the parameters are divided into three categories: Radiation, Condensation and TKE.
 
