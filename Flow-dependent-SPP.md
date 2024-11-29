@@ -37,7 +37,7 @@ The default max value of Flow dependent pattern is set to 3: ([src/arpifs/phys_d
 
 `    CALL SET_SPP_WEIGHTS(ZSPP_ALL%YSPP_CLOUD_WEIGHTS,KIDIA,KFDIA,ZSPP_WEIGHTS)`
 
-The patterns are applied in following order: ([src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-8b1ff30805f5b6df54b1f8043dc6a19c9c95843400217d135df387aca77849e0))
+The patterns are applied in following order: ([src/arpifs/phys_dmn/apl_arome.F90])
 
 ` ! Apply perturbation`
 
