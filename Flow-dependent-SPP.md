@@ -33,9 +33,9 @@ The default max value is set to 3.
 
 [src/arpifs/phys_dmn/apl_arome.F90](https://github.com/Hirlam/Harmonie/pull/1107/files#diff-5737efe402458717d7ffb86a3516361eae8b2609cc78ada961bee159f47c488a)
 
-`    ! Weights above 3, set to 3
-    WHERE (ZSPP_WEIGHTS(:) > 3.0_JPRB) ZSPP_WEIGHTS(:) = 3.0_JPRB
-    CALL SET_SPP_WEIGHTS(ZSPP_ALL%YSPP_CLOUD_WEIGHTS,KIDIA,KFDIA,ZSPP_WEIGHTS)`
+`    ! Weights above 3, set to 3`
+`    WHERE (ZSPP_WEIGHTS(:) > 3.0_JPRB) ZSPP_WEIGHTS(:) = 3.0_JPRB`
+`    CALL SET_SPP_WEIGHTS(ZSPP_ALL%YSPP_CLOUD_WEIGHTS,KIDIA,KFDIA,ZSPP_WEIGHTS)`
 
 
 
