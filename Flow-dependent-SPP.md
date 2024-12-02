@@ -51,7 +51,7 @@ At the moment the parameters are divided into three categories: Radiation, Conde
 
 | Perturbation    | Perturbs    | Action | CMPERT | CLIP|
 | :-----------    | :----------- | :----------- |:----------- |:---------|
-|P1: `LPERT_PSIGQSAT`       | `VSIGQSAT`             | Karoliina| 0.6|-| 
+|P1: `LPERT_PSIGQSAT`       | `VSIGQSAT`             | Karoliina| 0.6 Crashes, CMPERT1=0.3|-| 
 |P3: `LPERT_CLDDPTHDP`      | `RFRMIN(20)`           |          | 0.6|-|
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`           |          | 1.2|0.,5|
 |P5: `LPERT_ICENU`          | `RFRMIN(9)`            |Karoliina | 0.1|-|
