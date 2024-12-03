@@ -31,34 +31,34 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 
 ### Parameters to test
 
-| Perturbation    | Perturbs    | Action | Tests performed |Recommended settings |
-| :-----------    | :----------- | :----------- |:----------- |:----------
-|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | ||
-|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | ||
-|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | ||
-|P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| ||
-|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | ||
-|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|During summer no difference between logmean and uniform.|
-|P8: `LPERT_RADGR`                | `RADGR`                    | | ||
-|P9: `LPERT_RADSN`                | `RADSN`                     | | ||
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)||
-|P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | ||
-|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | ||
-|(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| ||
-|(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| ||
-|P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| ||
-|P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| ||
-|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform) ||
-|P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | ||
-|P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise| ||
+| Perturbation    | Perturbs    | Action | Tests performed |Recommended settings | Link to presentation with results |
+| :-----------    | :----------- | :----------- |:----------- |:----------| :----------
+|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | || ||
+|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | || ||
+|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || ||
+|P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || ||
+|P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | || ||
+|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|During summer no difference between logmean and uniform.| ||
+|P8: `LPERT_RADGR`                | `RADGR`                    | | || ||
+|P9: `LPERT_RADSN`                | `RADSN`                     | | || ||
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|| ||
+|P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | || ||
+|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | || ||
+|(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| || ||
+|(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| || ||
+|P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| || ||
+|P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| || ||
+|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform) || ||
+|P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | || ||
+|P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| || ||
 
 Suggestions for settings for P15-P18:
-| Perturbation    | Det. value    | CMPERT | Distribution |
-| :-----------    | :----------- | :----------- | :------------ |
-|P15:`LPERT_ALPHA`                 | 3      | 1.5 | uniform, offset=0.57 |
-|P16:`LPERT_RZNUC`                |  3     | 0.6 | log-normal (mean)   |
-|P17:`LPERT_RZMFDRY`           |  1     | 0.8  | log-normal (mean)    |
-|P18:`LPERT_RZMBCLOSURE` |  0.35| 1.5 | log-normal (mean)    |
+| Perturbation    | Det. value    | CMPERT | Distribution | Recommended settings after new tuning | Link to presentation with results |
+| :-----------    | :----------- | :----------- | :------------ | :------------ | :------------
+|P15:`LPERT_ALPHA`                 | 3      | 1.5 | uniform, offset=0.57 | | |
+|P16:`LPERT_RZNUC`                |  3     | 0.6 | log-normal (mean)   | | |
+|P17:`LPERT_RZMFDRY`           |  1     | 0.8  | log-normal (mean)    | |
+|P18:`LPERT_RZMBCLOSURE` |  0.35| 1.5 | log-normal (mean)    | | |
 
 SPP perturbations in development phase (not in repository):
 | Perturbation | Det. value | Description | Responsible |
