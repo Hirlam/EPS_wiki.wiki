@@ -32,7 +32,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 ### Parameters to test
 
 | Perturbation    | Perturbs    | Action | Tests performed |Recommended settings | Link to presentation with results |
-| :-----------    | :----------- | :----------- |:----------- |:----------| :----------
+| :--------    | :-------- | :-------- |:-------- |:------- | :-------
 |P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | || ||
 |P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | || ||
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || ||
