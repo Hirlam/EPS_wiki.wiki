@@ -69,28 +69,28 @@ SPP perturbations in development phase (not in repository):
 
 ### Links to presentations with results after tuning is finished:
 
-| Parameter    | Link
-| :--------    | :--------
-|5SPP | |
-|P1: `LPERT_PSIGQSAT` | |
-|P3: `LPERT_CLDDPTHDP` | |
-|P4: `LPERT_ICE_CLD_WGT` | |
-|P5: `LPERT_ICENU` | |
-|P6: `LPERT_KGN_ACON`   | |
-|P7: `LPERT_KGN_SBGR` | |
-|P8: `LPERT_RADGR` | |
-|P9: `LPERT_RADSN` | |
-|P10:`LPERT_RFAC_TWOC` | |
-|P11:`LPERT_RZC_H` | |
-|P12:`LPERT_RZL_INF`  | |
-|P15:`LPERT_ALPHA` | |
-|P16:`LPERT_RZNUC` | |
-|P17:`LPERT_RZMFDRY` | |
-|P18:`LPERT_RZMBCLOSURE` | |
-|P19:`LPERT_SLWIND` | |
-|P20: `LPERT_VTERM` | |
-|P21: `LPERT_RZNUC2` | |
-| P22: `LPERT_ALPHA2` | |
+| Parameter    | Link      | Mostly affects (weather parameter)|
+| :--------    | :-------- | :---------
+|5SPP | | | |
+|P1: `LPERT_PSIGQSAT` | |  |
+|P3: `LPERT_CLDDPTHDP` | | |
+|P4: `LPERT_ICE_CLD_WGT` | | |
+|P5: `LPERT_ICENU` | | |
+|P6: `LPERT_KGN_ACON`   | | |
+|P7: `LPERT_KGN_SBGR` | | |
+|P8: `LPERT_RADGR` | | |
+|P9: `LPERT_RADSN` | | |
+|P10:`LPERT_RFAC_TWOC` | | |
+|P11:`LPERT_RZC_H` | | |
+|P12:`LPERT_RZL_INF`  | | |
+|P15:`LPERT_ALPHA` | | |
+|P16:`LPERT_RZNUC` | | |
+|P17:`LPERT_RZMFDRY` | | |
+|P18:`LPERT_RZMBCLOSURE` | | |
+|P19:`LPERT_SLWIND` | | |
+|P20: `LPERT_VTERM` | | |
+|P21: `LPERT_RZNUC2` | | |
+|P22: `LPERT_ALPHA2` | | |
 
 
 
