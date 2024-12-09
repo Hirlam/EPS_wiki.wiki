@@ -50,7 +50,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| || 
 |P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform) || 
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | || 
-|P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| CMPERT1=0.1, CMPERT=0.2, CMPERT=0.3, CMPERT=0.4 (all uniforom with -0.1,0.1 clipping) || 
+|P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| CMPERT1=0.1, CMPERT=0.2, CMPERT=0.3, CMPERT=0.4 (all uniform with -0.1,0.1 clipping) || 
 
 Suggestions for settings for P15-P18:
 | Perturbation    | Det. value    | CMPERT | Distribution | Recommended settings after new tuning 
