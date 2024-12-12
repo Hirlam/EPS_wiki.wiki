@@ -38,17 +38,17 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || 
 |P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | || 
-|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform.| 
+|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform. More active summer and only for cloud parameters.| 
 |P8: `LPERT_RADGR`                | `RADGR`                    | | || 
 |P9: `LPERT_RADSN`                | `RADSN`                     | | || 
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|| 
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform)|Active more during summer and only for cloud parameters.| 
 |P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | || 
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | || 
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| || 
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| || 
 |P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| U15_O057, L01 - L04, | Uniform distr. CMPERT=1.5, offset 0.57 | 
 |P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| || 
-|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform) || 
+|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform) |Active only during summer. Affecting most parameters.| 
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | || 
 |P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| CMPERT1=0.1, CMPERT=0.2, CMPERT=0.3, CMPERT=0.4 (all uniform with -0.1,0.1 clipping) || 
 
