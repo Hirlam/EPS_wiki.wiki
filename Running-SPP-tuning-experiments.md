@@ -41,7 +41,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform. More active summer and only for cloud parameters.| 
 |P8: `LPERT_RADGR`                | `RADGR`                    | | || 
 |P9: `LPERT_RADSN`                | `RADSN`                     | | || 
-|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_Off045= 0.9(uniform) + Offset = 0.45 |Active more during summer and only for cloud parameters. **Recommend: Uniform with offset**| 
+|P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_Off045= 0.9(uniform) + Offset = 0.45 |Active more during summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9 with offset=0.45**| 
 |P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | || 
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | || 
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| || 
