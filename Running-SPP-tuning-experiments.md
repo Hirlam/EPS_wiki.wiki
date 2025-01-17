@@ -48,7 +48,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| || 
 |P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| U15_O057, L01 - L04, | Uniform distr. CMPERT=1.5, offset 0.57 | 
 |P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| || 
-|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform), CMPERT3_Offset0475=2 + offset=0.475 |Active only during summer. Affecting most parameters. Uniform dist better. Offset increase pit Ctot bias, but otherwise better. **Recommend: Uniform dist. with CMPERT=2 + offset=0.475**| 
+|P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform), CMPERT3_Offset0475=2 + offset=0.475 |Active only during summer. Affecting most parameters. Uniform dist better. Offset increase pit Ctot bias, but otherwise better. **Recommend: Uniform dist. with CMPERT=2 + offset=0.475** [Results](https://docs.google.com/presentation/d/1J9xUDFqH6hTSQdi4RCDHsoGgWGxY_caSl5RTEHm52-c/edit?usp=sharing)| 
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne | || 
 |P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| CMPERT1=0.1, CMPERT=0.2, CMPERT=0.3, CMPERT=0.4 (all uniform with -0.1,0.1 clipping) || 
 
