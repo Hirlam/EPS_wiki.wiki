@@ -38,7 +38,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || 
 |P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | || 
-|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform. More active summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9, without clipping.**| 
+|P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform. More active summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9, without clipping.** [Results](https://docs.google.com/presentation/d/1ZOROGkjQM1KHeWyUVTqCqzKEr2BdHcY94B9GGznvmUY/edit?usp=sharing)| 
 |P8: `LPERT_RADGR`                | `RADGR`                    | | || 
 |P9: `LPERT_RADSN`                | `RADSN`                     | | || 
 |P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_Off045= 0.9(uniform) + Offset = 0.45 |Active more during summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9 with offset=0.45**| 
