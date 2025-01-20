@@ -34,7 +34,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 | Perturbation    | Perturbs    | Action | Tests performed |Recommended settings | 
 | :--------    | :-------- | :-------- |:-------- |:------- 
 |P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | || 
-|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | || 
+|P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | [P3 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EbRF3Pm1yJJFt1Ki87iKGyABid_8UcYlkzNcNreZXL57VQ?e=ofYn1V) || 
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || 
 |P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | || 
