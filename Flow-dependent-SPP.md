@@ -67,5 +67,5 @@ At the moment the parameters are divided into three categories: Radiation, Conde
 |P15:`LPERT_ALPHA`          | `ALPHA`                |          | ||
 |P16:`LPERT_RZNUC`          | `RZNUC`                |          | ||
 |P17:`LPERT_RZMFDRY`        | `RZMFDRY`              |          | ||
-|P18:`LPERT_RZMBCLOSURE`    | `RZMBCLOSURE`          |  Janne   | 1.3||
+|P18:`LPERT_RZMBCLOSURE`    | `RZMBCLOSURE`          |  Janne   | 1.3|-|
 |P19:`LPERT_SLWIND`         | `V(M)`                 |          | ||
