@@ -33,7 +33,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 
 | Perturbation    | Perturbs    | Action | Tests performed |Recommended settings | 
 | :--------    | :-------- | :-------- |:-------- |:------- 
-|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | || 
+|P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | [P1 tests](https://docs.google.com/presentation/d/1Ye7SJ0SVwBxmRPycWjQfXaHEN2nlUn7HMvyflunB3yE/edit?usp=sharing)| Lognormal CMPERT=0.3| 
 |P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | [P3 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EbRF3Pm1yJJFt1Ki87iKGyABid_8UcYlkzNcNreZXL57VQ?e=ofYn1V) || 
 |P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || 
@@ -46,8 +46,8 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | || 
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| || 
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| || 
-|P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| U15_O057, L01 - L04, | Uniform distr. CMPERT=1.5, offset 0.57 | 
-|P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| || 
+|P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| [P15 tests](https://docs.google.com/presentation/d/1IsKm3mfY7nnK7N_LuWJ46-lKdr7bj5-taQd1pZ1yjRM/edit?usp=sharing) | Uniform distr. CMPERT=1.5, offset 0.57 | 
+|P16:`LPERT_RZNUC`               | `RZNUC`                     | Sverre/Inger-Lise| [P16 tests](https://docs.google.com/presentation/d/1vVYYKlOBqcAGHW_zMQUXnj6CExJ4OG450b9vo8na49Y/edit?usp=sharing) | Lognormal CMPERT=0.3 || 
 |P17:`LPERT_RZMFDRY`          | `RZMFDRY`                | Karoliina |CMPERT1=0.8 (logmean), CMPERT1=0.8 (uniform), CMPERT2=1.2 (logmean), CMPERT2=4 (uniform) , TAU_XLCOR=10800s_50000m (logmean), CMPERT3=2 (uniform), CMPERT3_Offset0475=2 + offset=0.475 |Active only during summer. Affecting most parameters. Uniform dist better. Offset increase pit Ctot bias, but otherwise better. **Recommend: Uniform dist. with CMPERT=2 + offset=0.475** [Results](https://drive.google.com/file/d/1VfrMHviuq-Fj0uqJIK0dsb6rQb64FdrG/view?usp=sharing)| 
 |P18:`LPERT_RZMBCLOSURE`| `RZMBCLOSURE`      | Janne |CMPERT1=1.5 (logmean), CMPERT1=1.5 (uniform), TAU_XLCOR=10800s_50000m (logmean, CMPERT2=6.0(uniform), CMPERT3=1.3(uniform)  | Affecting most cloud parameters. Uniform dist better. **Recommend: Uniform dist. with CMPERT=1.3, no offset.** [Results](https://drive.google.com/file/d/1s9VOTOgl4aMeqakaaw6XVamOU4BV1EY9/view?usp=sharing) | 
 |P19:`LPERT_SLWIND`| `V(M)` | Alan/Inger-Lise/Xiaohui| CMPERT1=0.1, CMPERT=0.2, CMPERT=0.3, CMPERT=0.4 (all uniform with -0.1,0.1 clipping). Experiments CMPERT=0.3,0.4 redone with clipping set to -0.2,0.2. CMPERT=0.05,0.075,0.15 (uniform_offset=0.5, clip='-0.1,0.1') |[Alan results uploaded to shiny](https://shiny.hirlam.org/harpVis/). Experiment names SPP_P19_U01_O05_winter, SPP_P19_U02_O05_winter, SPP_P19_U03_O05_winter_clipping, SPP_P19_U04_O05_winter_clipping [Xiaohui results](https://brunnur.vedur.is/pub/xiaohui/P19-tuning-experiments.pdf)|
