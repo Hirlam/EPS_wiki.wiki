@@ -35,7 +35,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 | :--------    | :-------- | :-------- |:-------- |:------- 
 |P1: `LPERT_PSIGQSAT`            | `VSIGQSAT`             | In operations | [P1 tests](https://docs.google.com/presentation/d/1Ye7SJ0SVwBxmRPycWjQfXaHEN2nlUn7HMvyflunB3yE/edit?usp=sharing)| Lognormal CMPERT=0.3| 
 |P3: `LPERT_CLDDPTHDP`        | `RFRMIN(20)`           | In operations | [P3 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EbRF3Pm1yJJFt1Ki87iKGyABid_8UcYlkzNcNreZXL57VQ?e=ofYn1V) || 
-|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | || 
+|P4: `LPERT_ICE_CLD_WGT`    | `RFRMIN(21)`            | In operations | [P4 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EYUqoOnnSyxLrv0WkAIQc5ABdvN0qO3Owre64Ac9w3kLIg?e=WgJsGH) || 
 |P5: `LPERT_ICENU`                  | `RFRMIN(9)`              | Pirkka, extra diagnostics| || 
 |P6: `LPERT_KGN_ACON`         | `RFRMIN(10)`            |Pirkka, extra diagnostics | || 
 |P7: `LPERT_KGN_SBGR`         | `RFRMIN(11)`             | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_U_C = uniform with Clip 0-1|During summer no difference between logmean and uniform. More active summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9, without clipping.** [Results](https://drive.google.com/file/d/1UqCw4mZYF_u9lcUeHX1cveSncxL8cPPE/view?usp=sharing)| 
