@@ -43,7 +43,7 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 |P9: `LPERT_RADSN`                | `RADSN`                     | | || 
 |P10:`LPERT_RFAC_TWOC`     | `RFAC_TWO_COEF`  | Karoliina | CMPERT1=0.3 (logmean), CMPERT1=0.9 (uniform), CMPERT1_Off045= 0.9(uniform) + Offset = 0.45 |Active more during summer and only for cloud parameters. **Recommend: Uniform dist. CMPERT=0.9 with offset=0.45** [Results](https://drive.google.com/file/d/1Rl9Z4_lQu1TDTUcM_DGBBYd9-3ULZ1dI/view?usp=sharing)| 
 |P11:`LPERT_RZC_H`                | `RZC_H`                      | In operations | [P11 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EbsiRn7traROt26PL_YehFYBziFwYI-s5VPDQ8TSsrbpWw?e=zK82Vm) || 
-|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | || 
+|P12:`LPERT_RZL_INF`             | `RZL_INF`                    | In operations | [P12 retuning tests](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EWoA8e-rRHNMnzRLL-ZzDD8BspI_cjeO3WBEBTlmLS3E5w?e=dQ4xHc) || 
 |(P13:`LPERT_RSWINHF`           | `RSWINHF`                 | ? )| || 
 |(P14:`LPERT_RLWINHF`            | `RLWINHF`                  | ? )| || 
 |P15:`LPERT_ALPHA`                | `ALPHA`                      | Sverre/Inger-Lise| [P15 tests](https://docs.google.com/presentation/d/1IsKm3mfY7nnK7N_LuWJ46-lKdr7bj5-taQd1pZ1yjRM/edit?usp=sharing) | Uniform distr. CMPERT=1.5, offset 0.57 | 
