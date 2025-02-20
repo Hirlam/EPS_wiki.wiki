@@ -29,6 +29,22 @@ Summer: 7-21 July 2022. Reason: 10-17 July there were problems with showers over
 Winter: 14 - 28 February 2023. A period with changing weather, both cold and mild.
 
 
+
+### Retuned operational 5 parameter setup
+
+P1: `LPERT_PSIGQSAT`  – lognormal, cmpert 0.25
+P3: `LPERT_CLDDPTHDP` – uniform, offset 0.5, cmpert 1.4
+P4: `LPERT_ICE_CLD_WGT` – uniform, offset 0.475, cmpert 1.0
+P11:`LPERT_RZC_H` - uniform, offset 0.5, cmpert 0.8
+P12:`LPERT_RZL_INF` – lognormal, cmpert 0.35
+
+The namelist entries are available on ATOS at:
+/perm/fi3/hm_home/spp_sp_oper_retune2/nam/harmonie_namelists.pm
+
+[Verification results](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EVIZuCYfLhNEpW7v0g4ucdEBRruHN9OHw55vAHSSXYm6EA?e=6hOuK4)
+
+
+
 ### Parameters to test
 
 | Perturbation    | Perturbs    | Action | Tests performed |Recommended settings | 
@@ -71,7 +87,8 @@ SPP perturbations in development phase (not in repository):
 
 | Parameter    | Link      | Mostly affects (weather parameter)|
 | :--------    | :-------- | :---------
-|5SPP | | | |
+|5SPP | [Verification](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EVIZuCYfLhNEpW7v0g4ucdEBRruHN9OHw55vAHSSXYm6EA?e=6hOuK4)
+ | | |
 |P1: `LPERT_PSIGQSAT` | |  |
 |P3: `LPERT_CLDDPTHDP` | | |
 |P4: `LPERT_ICE_CLD_WGT` | | |
