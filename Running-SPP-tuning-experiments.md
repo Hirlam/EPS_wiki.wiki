@@ -32,11 +32,11 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 
 ### Retuned operational 5 parameter setup
 
-|P1: `LPERT_PSIGQSAT`  – lognormal, cmpert 0.25|
-|P3: `LPERT_CLDDPTHDP` – uniform, offset 0.5, cmpert 1.4|
-|P4: `LPERT_ICE_CLD_WGT` – uniform, offset 0.475, cmpert 1.0|
-|P11:`LPERT_RZC_H` - uniform, offset 0.5, cmpert 0.8|
-|P12:`LPERT_RZL_INF` – lognormal, cmpert 0.35|
+> P1: `LPERT_PSIGQSAT`  – lognormal, cmpert 0.25
+> P3: `LPERT_CLDDPTHDP` – uniform, offset 0.5, cmpert 1.4
+> P4: `LPERT_ICE_CLD_WGT` – uniform, offset 0.475, cmpert 1.0
+> P11:`LPERT_RZC_H` - uniform, offset 0.5, cmpert 0.8
+> P12:`LPERT_RZL_INF` – lognormal, cmpert 0.35
 
 The namelist entries are available on ATOS at:
 /perm/fi3/hm_home/spp_sp_oper_retune2/nam/harmonie_namelists.pm
