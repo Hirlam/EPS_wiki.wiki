@@ -3,6 +3,7 @@
 A special setup/experiment has been created to speed up the SPP parameter tests. It runs in single precision. Only SPP perturbations are on, everything else is the same between the members (also the boundaries). This is to test and tune the individual SPP parameters. The control (for the two chosen periods and the MetCoOpB domain) have been run beforehand, and this special setup uses this control and only run the members, with no need for running assimilation and only running the 12 UTC cycle, which speeds up considerably. Note that in config_exp.h you should have USE_ARCUS=yes, even though ARCUS is not actually used (so you don't need to have access to ARCUS to be able to use this setup). The boundary data is stored on disk and the experiment is set up to read these for the two periods. 
 
 The two periods are as mentioned in **"Test periods": 7-21 July 2022 and 14-28 February 2023.** 
+(Only for Radiation parameters suggested by Karl-Ivar: 14-28 April 2024 and 5 -19  September 2024)
 
 Step-by-step to set up the experiment in your hm_home catalog:
 
