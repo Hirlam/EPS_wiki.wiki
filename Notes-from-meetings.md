@@ -10,7 +10,7 @@ Notes: https://docs.google.com/document/d/1XjrJszv4pea--k3cjYeYyCd6WwvJJCr5-XDgF
 Presentation: https://docs.google.com/presentation/d/1MtO6e_oexivOp0e-pkmlTVysmQAkuqewPDarWwBGLis/edit?usp=sharing
 
 ### ** SPP meeting 13 January 2025 **
-https://docs.google.com/presentation/d/1X_X9JdiuPDc8NURw3J282b9CjwcvXzlvzgL1XhkIf8M/edit?usp=sharing
+Presentation with notes:https://docs.google.com/presentation/d/1X_X9JdiuPDc8NURw3J282b9CjwcvXzlvzgL1XhkIf8M/edit?usp=sharing
 
 ### **SPP planning meeting 28 August 2024**
 https://docs.google.com/document/d/1KV0NKyL4q8pPdjraGw5bPRvuZ2yq15CJOzwXNNc3nNQ/edit?usp=sharing
