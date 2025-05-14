@@ -1,5 +1,5 @@
 ### **SPP meeting 13 May 2025**
-Presentation with notes: https://doodle.com/group-poll/participate/aQgmpQ0d
+Presentation with notes: https://docs.google.com/presentation/d/1xnl7CrkWYRFWqXVTVwEO-WDVfBdbYwiF0nUPYI8FNNQ/edit?usp=sharing
 
 ### **SPP meeting 22 April 2025**
 Presentation with notes: https://docs.google.com/presentation/d/1La828b7X_UYjHCOMPRZ43dfE3LW6Y65ngXF_qh6ftos/edit?slide=id.p#slide=id.p
