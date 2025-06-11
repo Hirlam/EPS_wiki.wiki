@@ -1,3 +1,6 @@
+### **SPP meeting 11 June 2025**
+Presentaton with notes: https://docs.google.com/presentation/d/1wK3PmlaaJRus49tuOtBHALH4V4wLP3TDeS8x3O0jNDA/edit?usp=sharing
+
 ### **SPP meeting 28 May 2025**
 Presentation with notes: https://docs.google.com/presentation/d/1MLKOwfU8oGUAEovL3cx7FzIYdnsak94cVqCwF5x7OjA/edit?usp=sharing
 
