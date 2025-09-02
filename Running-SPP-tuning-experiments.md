@@ -97,7 +97,7 @@ SPP perturbations in development phase (not in repository):
 |P6: `LPERT_KGN_ACON`   | | |
 |P7: `LPERT_KGN_SBGR` | | |
 |P8: `LPERT_RADGR` | | |
-|P9: `LPERT_RADSN` | | |
+|P9: `LPERT_RADSN` |[Results](https://docs.google.com/presentation/d/138EdSVAMpxNfOMEp5O8i_8kqwnzEsLJO2HkKp1q7euI/edit?usp=sharing) |Cloud parameters|
 |P10:`LPERT_RFAC_TWOC` | | |
 |P11:`LPERT_RZC_H` | | |
 |P12:`LPERT_RZL_INF`  | | |
