@@ -114,8 +114,8 @@ SPP perturbations in development phase (not in repository):
 |Parameters|Package|Results|
 | :--------    | :-------- | :---------
 |5SPP + P8 + P9|Radiation|[Results](https://docs.google.com/presentation/d/1PaW2ep0dTzSMOcwtcvoq9FSjra3Pqhwhd8JTiChM1qc/edit?usp=sharing)|
-|5SPP + |Microphysics 1| |
-|5SPP + |Microphysics 2| |
-|5SPP + |Shallow convection | |
-|5SPP + |Turbulence| |
-|5SPP + |Dynamics| |
+|5SPP + P1 + P4 + P5 + P6 + P7|Microphysics 1| |
+|5SPP + P15 + P16 + P20|Microphysics 2| |
+|5SPP +  P3 + P17 + P18|Shallow convection | |
+|5SPP + P10 + P11 + P12|Turbulence| |
+|5SPP + P19 |Dynamics| |
