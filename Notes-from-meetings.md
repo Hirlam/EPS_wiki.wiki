@@ -1,4 +1,4 @@
-### ** SPP meeting 3 September 2025**
+### **SPP meeting 3 September 2025**
 Presentation with notes: https://docs.google.com/presentation/d/1Rk3lsv5bNWF3Qcb8boloQ2sYTY5VCTd13nW6R6BtFKk/edit?usp=sharing
 
 ### **SPP meeting 11 June 2025**
