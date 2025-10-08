@@ -1,3 +1,6 @@
+### **SPP meeting 8 October 2025**
+Presentation with notes: https://docs.google.com/presentation/d/1KVWh4sGOLLLUR5hjlcrAB-V8gjf7TozcpfxxqbXoJJU/edit?usp=sharing
+
 ### **SPP meeting 3 September 2025**
 Presentation with notes: https://docs.google.com/presentation/d/1Rk3lsv5bNWF3Qcb8boloQ2sYTY5VCTd13nW6R6BtFKk/edit?usp=sharing
 
