@@ -31,27 +31,27 @@ Winter: 14 - 28 February 2023. A period with changing weather, both cold and mil
 
 ### Recommended settings cy46 after tuning exercise ###
 XLCOR=200000. and TAU_SPP=43200.
-| Perturbation  | Distribution | Offset | CMPERT | Clipping | Notes |
+| Perturbation  | Distribution | Offset | CMPERT   | Clipping | Notes |
 | :--------     | :-------- | :-------- |:-------- |:------- |:-------
-|P1 PSIGQSAT    | lognormal |           |
-|P3 CLDDPTHDP   | uniform   | 0.5       |
-|P4 ICE_CLD_WGT | uniform   | 0.465     |
-|P5 ICENU       | uniform   | 0.475     |
-|P6 KGN_ACON    | lognormal |           |
-|P7 KGN_SBGR    | lognormal |           |
-|P8 RADGR       | lognormal |           |
-|P9 RADSN       | lognormal |           |
-|P10 RFAC_TWOC  | uniform   | 0.45      |
-|P11 RZC_H      | uniform   | 0.5       |
-|P12 RZL_INF    | lognormal |           |     |    | Correlated with RZC_H |
-|P15 ALPHA      | uniform   | 0.57      |
-|P16 RZNUC      | lognormal |           |
-|P17 RZMFDRY    | uniform   | 0.445     |
-|P18 RZMBCLOSURE| uniform   | 0.5       |
-|P19 SLWIND     | uniform   | 0.5       |
-|P20 VTERM      | uniform   | 0.41      |
-|P21 CV         | uniform   | 0.4       | | | Surface |
-|P22 RSMIN      | uniform   | 0.4       | | |Surface |
+|P1 PSIGQSAT    | lognormal |           | 0.25     |
+|P3 CLDDPTHDP   | uniform   | 0.5       | 1.4      |
+|P4 ICE_CLD_WGT | uniform   | 0.465     | 1.0      |
+|P5 ICENU       | uniform   | 0.475     | 1.5      |
+|P6 KGN_ACON    | lognormal |           | 1.5      |
+|P7 KGN_SBGR    | lognormal |           | 0.3      |
+|P8 RADGR       | lognormal |           | 0.4      |
+|P9 RADSN       | lognormal |           | 0.175    |
+|P10 RFAC_TWOC  | uniform   | 0.45      | 0.9      |
+|P11 RZC_H      | uniform   | 0.5       | 0.75     |
+|P12 RZL_INF    | lognormal |           | 0.33     |    | Correlated with RZC_H |
+|P15 ALPHA      | uniform   | 0.57      | 1.5      |
+|P16 RZNUC      | lognormal |           | 0.3      |
+|P17 RZMFDRY    | uniform   | 0.445     | 1.6      |
+|P18 RZMBCLOSURE| uniform   | 0.5       | 1.3      |
+|P19 SLWIND     | uniform   | 0.5       | 0.05     |
+|P20 VTERM      | uniform   | 0.41      | 1.4      |
+|P21 CV         | uniform   | 0.4       | 1.4      | | Surface |
+|P22 RSMIN      | uniform   | 0.4       | 1.4      | |Surface |
 
 
 ### Retuned operational 5 parameter setup
