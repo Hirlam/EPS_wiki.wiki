@@ -44,7 +44,27 @@ The namelist entries are available on ATOS at:
 
 [Verification results](https://fmi100-my.sharepoint.com/:b:/g/personal/pirkka_ollinaho_fmi_fi/EVIZuCYfLhNEpW7v0g4ucdEBRruHN9OHw55vAHSSXYm6EA?e=6hOuK4)
 
-
+### Recommended settings cy46 ###
+XLCOR=200000. and TAU_SPP=43200.
+| Perturbation | Distribution | Offset | CMPERT | Clipping | Notes |
+| :--------    | :-------- | :-------- |:-------- |:------- |:-------
+|P1 PSIGQSAT   | 
+|P3 CLDDPTHDP
+|P4 ICE_CLD_WGT
+|P5 ICENU
+|P6 KGN_ACON
+|P7 KGN_SBGR
+|P8 RADGR
+|P9 RADSN
+|P10 RFAC_TWOC
+|P11 RZC_H
+|P12 RZL_INF
+|P15 RZL_INF
+|P16 RZNUC
+|P17 RZMFDRY
+|P18 RZMBCLOSURE
+|P19 SLWIND
+|P20 VTERM
 
 ### Parameters to test
 
