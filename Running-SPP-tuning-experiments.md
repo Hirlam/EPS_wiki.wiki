@@ -29,27 +29,29 @@ Summer: 7-21 July 2022. Reason: 10-17 July there were problems with showers over
 
 Winter: 14 - 28 February 2023. A period with changing weather, both cold and mild.
 
-### Recommended settings cy46 ###
+### Recommended settings cy46 after tuning exercise ###
 XLCOR=200000. and TAU_SPP=43200.
-| Perturbation | Distribution | Offset | CMPERT | Clipping | Notes |
-| :--------    | :-------- | :-------- |:-------- |:------- |:-------
-|P1 PSIGQSAT   | 
-|P3 CLDDPTHDP
-|P4 ICE_CLD_WGT
-|P5 ICENU
-|P6 KGN_ACON
-|P7 KGN_SBGR
-|P8 RADGR
-|P9 RADSN
-|P10 RFAC_TWOC
-|P11 RZC_H
-|P12 RZL_INF
-|P15 RZL_INF
-|P16 RZNUC
-|P17 RZMFDRY
-|P18 RZMBCLOSURE
-|P19 SLWIND
-|P20 VTERM
+| Perturbation  | Distribution | Offset | CMPERT | Clipping | Notes |
+| :--------     | :-------- | :-------- |:-------- |:------- |:-------
+|P1 PSIGQSAT    | lognormal |
+|P3 CLDDPTHDP   | uniform   |
+|P4 ICE_CLD_WGT | uniform   |
+|P5 ICENU       | uniform   |
+|P6 KGN_ACON    | lognormal |
+|P7 KGN_SBGR    | lognormal |
+|P8 RADGR       | lognormal |
+|P9 RADSN       | lognormal |
+|P10 RFAC_TWOC  | uniform   |
+|P11 RZC_H      | uniform   |
+|P12 RZL_INF    | lognormal |      |     |    | Correlated with RZC_H |
+|P15 ALPHA      | uniform   |
+|P16 RZNUC      | lognormal |
+|P17 RZMFDRY    | uniform   |
+|P18 RZMBCLOSURE| uniform   |
+|P19 SLWIND     | uniform   |
+|P20 VTERM      | uniform   |
+|P21 CV         | uniform   | | | Surface |
+|P22 RSMIN      | uniform   | | |Surface |
 
 
 ### Retuned operational 5 parameter setup
