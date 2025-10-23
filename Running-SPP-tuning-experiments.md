@@ -36,7 +36,7 @@ XLCOR=200000. and TAU_SPP=43200.
 |P1 PSIGQSAT    | lognormal |           | 0.25     |              |                       | 
 |P3 CLDDPTHDP   | uniform   | 0.5       | 1.4      | 0. - 100000. |                       |
 |P4 ICE_CLD_WGT | uniform   | 0.465     | 1.0      | 0. - 100.    |                       |
-|P5 ICENU       | uniform   | 0.475     | 1.5      | 0. - 100000. |                       |
+|P5 ICENU       | uniform   | 0.475     | 1.5      | 0. - 100000. | XLCOR=50000, TAU=10800|
 |P6 KGN_ACON    | lognormal |           | 1.5      |              |                       |
 |P7 KGN_SBGR    | lognormal |           | 0.3      | 0. - 1.      |                       |    
 |P8 RADGR       | lognormal |           | 0.4      | 0. - 2.      |                       |
