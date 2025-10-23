@@ -35,14 +35,14 @@ XLCOR=200000. and TAU_SPP=43200.
 | :--------     | :-------- | :-------- |:-------- |:------- |:-------
 |P1 PSIGQSAT    | lognormal |           | 0.25     |              |                       | 
 |P3 CLDDPTHDP   | uniform   | 0.5       | 1.4      | 0. - 100000. |                       |
-|P4 ICE_CLD_WGT | uniform   | 0.465     | 1.0      | 0. - 100.    |                       |
+|P4 ICE_CLD_WGT | uniform   | 0.465     | 1.0      | 0.01 - 100.  |                       |
 |P5 ICENU       | uniform   | 0.475     | 1.5      | 0. - 100000. | XLCOR=50000, TAU=10800|
 |P6 KGN_ACON    | lognormal |           | 1.5      |              |                       |
 |P7 KGN_SBGR    | lognormal |           | 0.3      | 0. - 1.      |                       |    
 |P8 RADGR       | lognormal |           | 0.4      | 0. - 2.      |                       |
 |P9 RADSN       | lognormal |           | 0.175    | 0. - 2.      |                       |
 |P10 RFAC_TWOC  | uniform   | 0.45      | 0.9      | 0. - 100.    |                       |
-|P11 RZC_H      | uniform   | 0.5       | 0.75     | 0. - 100.    |                       |
+|P11 RZC_H      | uniform   | 0.5       | 0.75     | 0.001 - 100. |                       |
 |P12 RZL_INF    | lognormal |           | 0.33     |              | Correlated with RZC_H |
 |P15 ALPHA      | uniform   | 0.57      | 1.5      | 0. - 100.    |                       |
 |P16 RZNUC      | lognormal |           | 0.3      |              |                       |
