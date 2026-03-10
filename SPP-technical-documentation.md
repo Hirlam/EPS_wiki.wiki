@@ -15,3 +15,5 @@ IF ( ZQP(JIJ) > ZRTMIN(2) ) THEN
 
 For a full detailed SPP workflow, see the google doc:
 https://docs.google.com/document/d/1AFmLsPXPpLIzQjw8CCjPra-ph8atkLiaYo8JbFhpfCo/edit?usp=sharing
+
+SSP workflow for (ZRC_H, RZL_INF, ZFAC_TWO_COEF, RZMFDRY, RMBCLOSURE, CLDDPTHDP) is also here https://docs.google.com/document/d/1dQTX7cU5hcX8MZNmPV1y8URvbgerOwE_Ub_S1Fq4PaY/edit?tab=t.0
