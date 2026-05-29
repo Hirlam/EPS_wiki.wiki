@@ -2,7 +2,8 @@
 
 #1 Mostly clear skies throughout the forecast range, 2025011112+48h
 
-<img width="1200" height="400" alt="meps_preop_2025011112+06" src="https://github.com/user-attachments/assets/9657db2c-58d9-49c1-abdd-b97475fa8edb" />
+<img width="1200" height="400" alt="2025012112" src="https://github.com/user-attachments/assets/ba40785c-737d-4279-92c1-6e07a337ef09" />
+
 
 #2 Mostly overcast,
  extended period of snowfall, 2025012112+48h 
