@@ -1,12 +1,13 @@
-3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49.
+3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The synoptic situations are presented through fields of t2m (1st column), rh2m (2nd column), wind 10m (3rd column), and through an information rich 4th panel showing total cloud cover in shades of grey, liquid phase precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. 
 
 #1 Mostly clear skies throughout the forecast range, 2025011112+48h
 
-<img width="1200" height="400" alt="2025012112" src="https://github.com/user-attachments/assets/ba40785c-737d-4279-92c1-6e07a337ef09" />
 
 
-#2 Mostly overcast,
- extended period of snowfall, 2025012112+48h 
+
+#2 2025012112+48h, mostly overcast, extended period of snowfall and mixed phase precipitation 
+
+<img width="1200" height="350" alt="2025012112" src="https://github.com/user-attachments/assets/ba40785c-737d-4279-92c1-6e07a337ef09" />
 
 #3 Mixed, heavy snowfall, 2025012912+48h
 
