@@ -9,3 +9,4 @@
 
 #3 Mixed, heavy snowfall, 2025012912+48h
 
+<img width="4800" height="1800" alt="meps_preop_t2m_rh2m_wind10m_2025012912+03" src="https://github.com/user-attachments/assets/5bc5b36d-040f-4091-86c4-86aa2286853c" />
