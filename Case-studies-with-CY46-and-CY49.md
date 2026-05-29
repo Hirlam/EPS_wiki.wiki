@@ -1,14 +1,15 @@
 3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The synoptic situations are presented through fields of 2m temperature (1st column), 2m relative humidity (2nd column), 10m wind speed (3rd column), and through an information packed 4th panel showing total cloud cover in shades of grey, liquid precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. Also the mean sea-level pressure contours are plotted in panels 1-3.
 
-#1 Mostly clear skies throughout the forecast range, 2025011112+48h
+**Case #1:** Mostly clear skies throughout the forecast range, 2025011112+48h
+
+<img width="1200" height="330" alt="2025011112" src="https://github.com/user-attachments/assets/d8333501-4d39-4ad3-9efd-eea100af2988" />
 
 
+**Case #2:** 2025012112+48h, mostly overcast, extended period of snowfall and mixed phase precipitation 
+
+<img width="1200" height="330" alt="2025012112" src="https://github.com/user-attachments/assets/6e9f569f-e47e-485e-8ad8-e1afc13245f5" />
 
 
-#2 2025012112+48h, mostly overcast, extended period of snowfall and mixed phase precipitation 
+**Case #3:** Mixed, heavy snowfall, 2025012912+48h
 
-<img width="1200" height="350" alt="2025012112" src="https://github.com/user-attachments/assets/ba40785c-737d-4279-92c1-6e07a337ef09" />
-
-#3 Mixed, heavy snowfall, 2025012912+48h
-
-<img width="1200" height="400" alt="meps_preop_t2m_rh2m_wind10m_2025012912+03" src="https://github.com/user-attachments/assets/5bc5b36d-040f-4091-86c4-86aa2286853c" />
+<img width="1200" height="330" alt="2025012912" src="https://github.com/user-attachments/assets/70057d3e-badb-4c17-92b0-779c4a33e7a4" />
