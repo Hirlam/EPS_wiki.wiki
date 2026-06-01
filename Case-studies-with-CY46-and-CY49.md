@@ -2,14 +2,30 @@
 
 **Case #1:** Mostly clear skies throughout the forecast range, 2025011112+48h
 
-<img width="1200" height="330" alt="2025011112" src="https://github.com/user-attachments/assets/d8333501-4d39-4ad3-9efd-eea100af2988" />
+<img width="1200" height="300" alt="2025011112" src="https://github.com/user-attachments/assets/d8333501-4d39-4ad3-9efd-eea100af2988" />
 
 
 **Case #2:** 2025012112+48h, mostly overcast, extended period of snowfall and mixed phase precipitation 
 
-<img width="1200" height="330" alt="2025012112" src="https://github.com/user-attachments/assets/6e9f569f-e47e-485e-8ad8-e1afc13245f5" />
+<img width="1200" height="300" alt="2025012112" src="https://github.com/user-attachments/assets/6e9f569f-e47e-485e-8ad8-e1afc13245f5" />
 
 
 **Case #3:** Mixed, heavy snowfall, 2025012912+48h
 
-<img width="1200" height="330" alt="2025012912" src="https://github.com/user-attachments/assets/70057d3e-badb-4c17-92b0-779c4a33e7a4" />
+<img width="1200" height="300" alt="2025012912" src="https://github.com/user-attachments/assets/70057d3e-badb-4c17-92b0-779c4a33e7a4" />
+
+
+**Case #4:** Front moving through, wet, 2025060612+48h
+
+<img width="1200" height="300" alt="2025060612" src="https://github.com/user-attachments/assets/7ac310aa-7b47-4cc8-8d6d-e43eb0c470b9" />
+
+
+**Case #5:** Clear skies, heat wave, 2025071812+48h
+
+<img width="1200" height="300" alt="2025071812" src="https://github.com/user-attachments/assets/1ccfbbbb-e959-46cb-9433-a31dbaaf383c" />
+
+
+**Case #6:** Day-time small-scale convective activity over large area, heat wave, 2025072412+48h
+
+<img width="1200" height="300" alt="2025072412" src="https://github.com/user-attachments/assets/d058ff94-b13b-4f68-9e8d-8fb67cf5de8b" />
+
