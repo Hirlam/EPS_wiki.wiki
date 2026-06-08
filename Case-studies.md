@@ -32,5 +32,26 @@
 <img width="1200" height="300" alt="2025072412" src="https://github.com/user-attachments/assets/d058ff94-b13b-4f68-9e8d-8fb67cf5de8b" />
 
 
-# Verification one perturbation at a time
+# Verification one perturbation at a time, CY46 vs CY49
+
+In the following, verification against point observations is presented. 
+
+## Spread winter
+
+### Low-level cloud cover
+
+<img width="7200" height="9000" alt="verif_CClow_2025011112__all_spread" src="https://github.com/user-attachments/assets/1b3a6f60-6ef7-4462-a233-ec14d7b88fbb" />
+
+
+### Total cloud cover
+
+### Cloud base height
+
+### Precipitation
+
+### 2m temperature
+
+### 2m dew point temperature
+
+### 10m wind speed
 
