@@ -57,16 +57,40 @@ The results valid for low-level cloud cover are quite identical here.
 
 
 ### Precipitation
+Although spread of precipitation is not the best thing to look at, it is used here as an indicator what might be happening in the ensembles.
+
+We can see here a lot of differences between the synoptic situation: For the 1st case where the precipitation is mostly happening in the Norwegian mountains and over the Baltics in a very mixed phase, P18 (VTERM) is most active in generating perturbations and many of the other parameters are active as well. For the 2nd case with a long-lasting stratiform looking light precipitation situation, P5 (ICENU), P11, P13 in CY49 (ALPHAC2) and P18 are quite equally active. Also P16 (RZMBCLOSURE) and P17 (SLWIND) are able to produce more spread later in the forecast. For the heavy snowing event (3rd date), P11 is dominating, but P16 and P18 are also relatively active here.
+
+
+<img width="1200" height="600" alt="verif_AccPcp6h_2025011112__all_spread" src="https://github.com/user-attachments/assets/5faba8e9-343f-48eb-b952-8a92aae01879" />
+
+<img width="1200" height="600" alt="verif_AccPcp6h_2025012112__all_spread" src="https://github.com/user-attachments/assets/efed68dc-acd1-45fa-94ca-5cb16ddac987" />
+
+<img width="1200" height="600" alt="verif_AccPcp6h_2025012912__all_spread" src="https://github.com/user-attachments/assets/487a8766-791b-409b-a4f2-0abf092cc3d2" />
+
 
 ### 2m temperature
+P11 very dominant.
+
+<img width="1200" height="600" alt="verif_T2m_2025012912__all_spread" src="https://github.com/user-attachments/assets/cddb45b9-a87f-478c-80c1-58a8f3aa5f3f" />
 
 ### 2m dew point temperature
 
+P11 dominating.
+
+<img width="1200" height="600" alt="verif_Td2m_2025012912__all_spread" src="https://github.com/user-attachments/assets/84dbca4c-e26a-4659-9ebc-9ed2b5b2d542" />
+
 ### 10m wind speed
+
+P11 is very dominant here.
+
+<img width="1200" height="600" alt="verif_S10m_2025011112__all_spread" src="https://github.com/user-attachments/assets/171f686d-6fa0-4d84-baca-fb9896b406fb" />
+
+<img width="1200" height="600" alt="verif_S10m_2025012912__all_spread" src="https://github.com/user-attachments/assets/8e7ec395-1dab-4eb1-80b5-ea8d5c483742" />
 
 ### Mean sea-level pressure
 
-As expected, perturbations to the dynamics (P17; SLWIND) is able to produce a lot of spread here. Interestingly, for the 2nd date, P11 is giving similar impact as P17. For the two other dates this is not the case.
+As expected, perturbations to the dynamics (P17; SLWIND) is able to produce a lot of spread here. Interestingly, especially for the 2nd date, P11 is giving similar impact as P17. There is also a noticeable difference between the two cycles for P17 in the 3rd date (snow storm).
 
 <img width="1200" height="600" alt="verif_Pmsl_2025012112__all_spread" src="https://github.com/user-attachments/assets/e5c57284-111a-40a5-b1ab-333f81c00f61" />
 
