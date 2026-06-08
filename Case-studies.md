@@ -40,7 +40,7 @@ In the following, verification against point observations is presented.
 
 ### Low-level cloud cover
 
-<img width="7200" height="9000" alt="verif_CClow_2025011112__all_spread" src="https://github.com/user-attachments/assets/1b3a6f60-6ef7-4462-a233-ec14d7b88fbb" />
+<img width="1200" height="300" alt="verif_CClow_2025011112__all_spread" src="https://github.com/user-attachments/assets/1b3a6f60-6ef7-4462-a233-ec14d7b88fbb" />
 
 
 ### Total cloud cover
