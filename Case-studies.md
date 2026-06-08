@@ -62,6 +62,8 @@ The results valid for low-level cloud cover are quite identical here.
 
 ### Cloud base height
 
+Most perturbations seem to be able to introduce some variance into cloud base height. For the 1st date, P1, P11, P15 (RZMFDRY) and P16 produce almost equal amount of spread. But, also P4, P5, P10, P12, P17 and P18 are active. For the 2nd date, P1, P4 and P11 are the most active, but also P12, P13, P17 and P18 are able to produce relatively much spread. For the 3rd date, P1 and P11 are clearly more active than the others. Of notice is that perturbations to P6, P9 and P14 that have not shown too much spread for any other fields are able to produce some here.
+
 [11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQB9GVmxSFrARqmJ0vi-FKPnAZWWDaFeCKB-kEeNm3PLDTI?e=Fd1umn)
 
 [21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDCXvNl9gffRYCXnJrbIH0ZAUFTxMi65YAlNVrcMFATDzE?e=cMUEXH)
