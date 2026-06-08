@@ -186,4 +186,14 @@ Date 5, most parameters active, a large initial jump in the spread. P17 on equal
 Date 6, P17 slightly more active than P3, P11, P12, P15 and P16.
 
 
-## Verification of MEPS physics and 91-levels with 19SPP and full EPS system
+# Verification of MEPS physics and 91-levels with 19SPP and full EPS system
+
+The same dates were used to check differences between Harmonie CY46h1.1.2 that is almost identical to the version that most SPP tests were run and MEPS physics configuration planned for running CY46 in MEPS_preop. The most relevant switches are: 
+
+  'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
+  'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
+  'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
+  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model) 
+  'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
+  'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
+
