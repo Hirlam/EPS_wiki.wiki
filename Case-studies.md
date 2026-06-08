@@ -54,6 +54,10 @@ The results valid for low-level cloud cover are quite identical here.
 
 [11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQB9GVmxSFrARqmJ0vi-FKPnAZWWDaFeCKB-kEeNm3PLDTI?e=Fd1umn)
 
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDCXvNl9gffRYCXnJrbIH0ZAUFTxMi65YAlNVrcMFATDzE?e=cMUEXH)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDCOR_4BGuCTam-a6KZ28HrAd6iKmULZh9BEjDPx2ucsNs?e=8clyfC)
+
 ### Precipitation
 Although spread of precipitation is not the best thing to look at, it is used here as an indicator what might be happening in the ensembles.
 
