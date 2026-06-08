@@ -63,8 +63,11 @@ Although spread of precipitation is not the best thing to look at, it is used he
 
 We can see here a lot of differences between the synoptic situation: For the 1st case where the precipitation is mostly happening in the Norwegian mountains and over the Baltics in a very mixed phase, P18 (VTERM) is most active in generating perturbations and many of the other parameters are active as well. For the 2nd case with a long-lasting stratiform looking light precipitation situation, P5 (ICENU), P11, P13 in CY49 (ALPHAC2) and P18 are quite equally active. Also P16 (RZMBCLOSURE) and P17 (SLWIND) are able to produce more spread later in the forecast. For the heavy snowing event (3rd date), P11 is dominating, but P16 and P18 are also relatively active here.
 
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAtV-cVg56nTJDwVLG4Z6XwATFw1DLK9yCmnZtCrJjzFy4?e=PLhUvH)
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAJSUAPQNMASY6_d5cEO6wwAVYJYA5Q6TZH4WqRHSMB_PY?e=tt8WPp)
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCQ5-jZkyitSpK8XMRAlMRAAeZZRHv33iREPAzoCOy1gjs?e=ByST5y)
 
-<img width="1200" height="600" alt="verif_AccPcp6h_2025011112__all_spread" src="https://github.com/user-attachments/assets/5faba8e9-343f-48eb-b952-8a92aae01879" />
+!<img width="1200" height="600" alt="verif_AccPcp6h_2025011112__all_spread" src="https://github.com/user-attachments/assets/5faba8e9-343f-48eb-b952-8a92aae01879" />
 
 <img width="1200" height="600" alt="verif_AccPcp6h_2025012112__all_spread" src="https://github.com/user-attachments/assets/efed68dc-acd1-45fa-94ca-5cb16ddac987" />
 
