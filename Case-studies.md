@@ -184,3 +184,6 @@ Date 4, big difference between full set of SPP here originating from differences
 Date 5, most parameters active, a large initial jump in the spread. P17 on equal terms with P1, P3, P11, P12, P13 and P15.
 
 Date 6, P17 slightly more active than P3, P11, P12, P15 and P16.
+
+
+## Verification of MEPS physics and 91-levels with 19SPP and full EPS system
