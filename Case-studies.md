@@ -42,13 +42,23 @@ In the following, verification against point observations is presented. Note tha
 
 For all three cases, P11 (RZC_H) seems to be the most active after an initial spin-up. P1 (VSIGQSAT) for some curious reason induces a lot of spread in the initialization period of the model and then falls to be the 2nd most active perturbation. Some variation exists in some parameters depending on the synoptic situation: P16 (RZMBCLOSURE) is as active as P11 for the 1st case of mostly clear skies, but not too active during the latter 2 dates.
 
-<img width="1200" height="600" alt="verif_CClow_2025011112__all_spread" src="https://github.com/user-attachments/assets/1b3a6f60-6ef7-4462-a233-ec14d7b88fbb" />
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQD64H_VANZHQbOq7kvy8PjLAacRMVv-6u3CAnbtSGryzaU?e=4E2g0p)
 
-<img width="1200" height="600" alt="verif_Cbase_2025012112__all_spread" src="https://github.com/user-attachments/assets/5c130aca-d51e-42b8-836f-98c723f970fa" />
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDnOJS9MeyRT4noUyoZwrndAZ_t_8eSqtm1Sq9NGHGOWjI?e=GeZckp)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCwmbagIpqEQ6E-WYXzGAoyAdrcRWRcD_8h17fIHmv95fw?e=sw390M)
+
 
 ### Total cloud cover
 
 The results valid for low-level cloud cover are quite identical here.
+
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDbxEQRc_b7SZbjjOrco7eKAedBj_4B5c4xnEjHRlI6PyA?e=GRf4D1)
+
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCh92OTwLSiT52FCC3pbM_IAQKzFeGxiohrW19EPBi9pAM?e=3YsQ9h)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCWeChiIOC6TqmO4l0cUh8NAaM3ZvsOMx5J3OuZnVVADtw?e=AX2fNV)
+
 
 ### Cloud base height
 
@@ -58,45 +68,56 @@ The results valid for low-level cloud cover are quite identical here.
 
 [29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDCOR_4BGuCTam-a6KZ28HrAd6iKmULZh9BEjDPx2ucsNs?e=8clyfC)
 
+
 ### Precipitation
 Although spread of precipitation is not the best thing to look at, it is used here as an indicator what might be happening in the ensembles.
 
 We can see here a lot of differences between the synoptic situation: For the 1st case where the precipitation is mostly happening in the Norwegian mountains and over the Baltics in a very mixed phase, P18 (VTERM) is most active in generating perturbations and many of the other parameters are active as well. For the 2nd case with a long-lasting stratiform looking light precipitation situation, P5 (ICENU), P11, P13 in CY49 (ALPHAC2) and P18 are quite equally active. Also P16 (RZMBCLOSURE) and P17 (SLWIND) are able to produce more spread later in the forecast. For the heavy snowing event (3rd date), P11 is dominating, but P16 and P18 are also relatively active here.
 
 [11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAtV-cVg56nTJDwVLG4Z6XwATFw1DLK9yCmnZtCrJjzFy4?e=PLhUvH)
+
 [21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAJSUAPQNMASY6_d5cEO6wwAVYJYA5Q6TZH4WqRHSMB_PY?e=tt8WPp)
+
 [29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCQ5-jZkyitSpK8XMRAlMRAAeZZRHv33iREPAzoCOy1gjs?e=ByST5y)
-
-!<img width="1200" height="600" alt="verif_AccPcp6h_2025011112__all_spread" src="https://github.com/user-attachments/assets/5faba8e9-343f-48eb-b952-8a92aae01879" />
-
-<img width="1200" height="600" alt="verif_AccPcp6h_2025012112__all_spread" src="https://github.com/user-attachments/assets/efed68dc-acd1-45fa-94ca-5cb16ddac987" />
-
-<img width="1200" height="600" alt="verif_AccPcp6h_2025012912__all_spread" src="https://github.com/user-attachments/assets/487a8766-791b-409b-a4f2-0abf092cc3d2" />
 
 
 ### 2m temperature
 P11 very dominant.
 
-<img width="1200" height="600" alt="verif_T2m_2025012912__all_spread" src="https://github.com/user-attachments/assets/cddb45b9-a87f-478c-80c1-58a8f3aa5f3f" />
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCkEf9UyspyTJJS9blxe9qLAa9YXwH3dthKia1zDV8gtq4?e=JaUJQn)
+
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCJGFTovtqwS6WXZJ_xFTzfAU9Zqil26ekUk4fTI8wb87A?e=YYcVA7)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCKy-VZEchTR4BT28Qdg9FMAeBP_AjX_XSpO_-vaFtStds?e=bN8dH2)
 
 ### 2m dew point temperature
 
 P11 dominating.
 
-<img width="1200" height="600" alt="verif_Td2m_2025012912__all_spread" src="https://github.com/user-attachments/assets/84dbca4c-e26a-4659-9ebc-9ed2b5b2d542" />
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQApzNuYkwn6TYHXCdLkc3sVARS1iPD4_nhzCOcmjtTlsHQ?e=eWrlje)
+
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAAmSVanSg-TIXy7mx4W2I7Ae9eHSHT1JKo9QYdSiXjuMQ?e=pIegCB)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAtNQr2rrYvR51GBQ6MuCrHAVcEowgpBwNO2Kom5yLPhYY?e=stTaEu)
+
 
 ### 10m wind speed
 
 P11 is very dominant here.
 
-<img width="1200" height="600" alt="verif_S10m_2025011112__all_spread" src="https://github.com/user-attachments/assets/171f686d-6fa0-4d84-baca-fb9896b406fb" />
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQD6dillsyTxQZZCtg7IvYLZAVu1RYqRkw4NzoHxEH4uBTI?e=PQDqyu)
 
-<img width="1200" height="600" alt="verif_S10m_2025012912__all_spread" src="https://github.com/user-attachments/assets/8e7ec395-1dab-4eb1-80b5-ea8d5c483742" />
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQB0vh4XbyPoQp80Xd_2bdLYAbiKlh8lqT44YGXVRHYNc1g?e=sVFErt)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCzNEPN2c_BTZ0XKNF-tyZmATMdFjh5B2g6n3BxcYedtlQ?e=tXuQhx)
+
 
 ### Mean sea-level pressure
 
 As expected, perturbations to the dynamics (P17; SLWIND) is able to produce a lot of spread here. Interestingly, especially for the 2nd date, P11 is giving similar impact as P17. There is also a noticeable difference between the two cycles for P17 in the 3rd date (snow storm).
 
-<img width="1200" height="600" alt="verif_Pmsl_2025012112__all_spread" src="https://github.com/user-attachments/assets/e5c57284-111a-40a5-b1ab-333f81c00f61" />
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQBKJJd6OnQCSZbL2KuNQXLFAZ6bW3iiPzLrldRILJHVDA8?e=U2aLum)
 
-<img width="1200" height="600" alt="verif_Pmsl_2025012912__all_spread" src="https://github.com/user-attachments/assets/98b407a0-680e-404b-9910-1cb831ac1cef" />
+[21st Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAfXndR6iLpTrVARolDsSQtAe3afQct7ycQAxPkXgNydbo?e=lJYJsV)
+
+[29th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQBIe780JhbsS6ziL6sqJbKzAZiBHnpnTVYNbUZdk0zoYz0?e=NkKdwV)
