@@ -1,6 +1,6 @@
 # Synoptic situation 
 
-3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The synoptic situations are presented through fields of 2m temperature (1st column), 2m relative humidity (2nd column), 10m wind speed (3rd column), and through an information packed 4th panel showing total cloud cover in shades of grey, liquid precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. Also the mean sea-level pressure contours are plotted in panels 1-3.
+3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The CY46 version used was h1.1.1 and for CY49 the then (end of 2024) most recent dev-branch. The synoptic situations are presented through fields of 2m temperature (1st column), 2m relative humidity (2nd column), 10m wind speed (3rd column), and through an information packed 4th panel showing total cloud cover in shades of grey, liquid precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. Also the mean sea-level pressure contours are plotted in panels 1-3.
 
 **Case #1:** Mostly clear skies throughout the forecast range, 2025011112+48h
 
@@ -193,7 +193,10 @@ The same dates were used to check differences between Harmonie CY46h1.1.2 that i
   'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
   'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
   'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
-  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model) 
+
+  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
+ 
   'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
+
   'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
 
