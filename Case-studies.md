@@ -34,7 +34,7 @@
 
 # Verification one perturbation at a time, CY46 vs CY49
 
-In the following, verification against point observations is presented. 
+In the following, verification against point observations is presented. Note that the verification for CY49 for P15 and P16 was done in a model version where these perturbations were mistakenly removed from the code altogether.
 
 ## Spread winter
 
@@ -50,7 +50,11 @@ For all three cases, P11 (RZC_H) seems to be the most active after an initial sp
 
 ### Total cloud cover
 
+The results valid for low-level cloud cover are quite identical here.
+
 ### Cloud base height
+
+
 
 ### Precipitation
 
@@ -60,3 +64,10 @@ For all three cases, P11 (RZC_H) seems to be the most active after an initial sp
 
 ### 10m wind speed
 
+### Mean sea-level pressure
+
+As expected, perturbations to the dynamics (P17; SLWIND) is able to produce a lot of spread here. Interestingly, for the 2nd date, P11 is giving similar impact as P17. For the two other dates this is not the case.
+
+<img width="1200" height="600" alt="verif_Pmsl_2025012112__all_spread" src="https://github.com/user-attachments/assets/e5c57284-111a-40a5-b1ab-333f81c00f61" />
+
+<img width="1200" height="600" alt="verif_Pmsl_2025012912__all_spread" src="https://github.com/user-attachments/assets/98b407a0-680e-404b-9910-1cb831ac1cef" />
