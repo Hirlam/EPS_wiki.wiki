@@ -42,10 +42,8 @@ In the following, verification against point observations is presented. Note tha
 
 For all three cases, P11 (RZC_H) seems to be the most active after an initial spin-up. P1 (VSIGQSAT) for some curious reason induces a lot of spread in the initialization period of the model and then falls to be the 2nd most active perturbation. Some variation exists in some parameters depending on the synoptic situation: P16 (RZMBCLOSURE) is as active as P11 for the 1st case of mostly clear skies, but not too active during the latter 2 dates.
 
-2025011112
 <img width="1200" height="600" alt="verif_CClow_2025011112__all_spread" src="https://github.com/user-attachments/assets/1b3a6f60-6ef7-4462-a233-ec14d7b88fbb" />
 
-2025012112
 <img width="1200" height="600" alt="verif_Cbase_2025012112__all_spread" src="https://github.com/user-attachments/assets/5c130aca-d51e-42b8-836f-98c723f970fa" />
 
 ### Total cloud cover
@@ -54,7 +52,7 @@ The results valid for low-level cloud cover are quite identical here.
 
 ### Cloud base height
 
-
+[11th Jan](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQB9GVmxSFrARqmJ0vi-FKPnAZWWDaFeCKB-kEeNm3PLDTI?e=Fd1umn)
 
 ### Precipitation
 Although spread of precipitation is not the best thing to look at, it is used here as an indicator what might be happening in the ensembles.
