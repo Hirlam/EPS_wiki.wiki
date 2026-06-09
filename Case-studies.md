@@ -225,6 +225,6 @@ The same dates were used to check differences between Harmonie CY46h1.1.2 that i
 
 The two setup display very similar spread and RMSE characteristics for all 6 case studies. Below is an example of cloud base height for one winter and one summer date.
 
-<img width="1200" height="1200" alt="verif_Cbase_2025011112_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/4d6cbf4b-ae9d-4ba4-baa8-2b47d5b5aa4a" />
+<img width="1200" height="800" alt="verif_Cbase_2025011112_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/4d6cbf4b-ae9d-4ba4-baa8-2b47d5b5aa4a" />
 
-<img width="1200" height="1200" alt="verif_Cbase_2025072412_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/514a419d-ec15-4c7b-aa80-65290c7872ac" />
+<img width="1200" height="600" alt="verif_Cbase_2025072412_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/514a419d-ec15-4c7b-aa80-65290c7872ac" />
