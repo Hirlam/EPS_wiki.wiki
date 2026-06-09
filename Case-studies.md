@@ -132,10 +132,10 @@ Date 4, most active: P1, P3, P11, P12, P13, P15, P16 and P17. Also, all the rest
 [6th Jun](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQBe1iJF8JRuQKzay0DReKtiAeha-vLW6HLSZyGBSQAH7CU?e=PYcp0p)
 
 Date 5, quite similar to date 4.
-[18th Jul]()
+[18th Jul](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQCtKNPJ0yLySrpZDtk1czy0AQBnoZRL8PQNi0YC8XpNr0c?e=RFZ8Tx)
 
 Date 6, noticeably different case, particularly because P1 and P11 are not that active here. P3 and P16 most active.
-[24th Jul]()
+[24th Jul](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQDnE6VWxeoxRL5K_4f4gcEFAR4E6OogPyIlZIHV3eJDAAY?e=zEDblt)
 
 ### Total cloud cover
 Date 4, quite similar to low-cloud cover with the exception that P1 and P16 don't stick out as much. Also P1 is much less active in the beginning as before.
@@ -214,10 +214,10 @@ Date 6, P17 slightly more active than P3, P11, P12, P15 and P16.
 
 The same dates were used to check differences between Harmonie CY46h1.1.2 that is almost identical to the version that most SPP tests were run and MEPS physics configuration planned for running CY46 in MEPS_preop. The most relevant switches are: 
 
-*   'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
-*  'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
-*  'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
-*  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
-*  'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
-*  'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
+* 'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
+* 'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
+* 'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
+* 'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
+* 'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
+* 'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
 
