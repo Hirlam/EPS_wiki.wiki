@@ -129,74 +129,95 @@ As expected, perturbations to the dynamics (P17; SLWIND) is able to produce a lo
 
 ### Low-level cloud cover
 Date 4, most active: P1, P3, P11, P12, P13, P15, P16 and P17. Also, all the rest are active in quite similar amounts to each other.
+[6th Jun](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQBe1iJF8JRuQKzay0DReKtiAeha-vLW6HLSZyGBSQAH7CU?e=PYcp0p)
 
 Date 5, quite similar to date 4.
+[18th Jul]()
 
 Date 6, noticeably different case, particularly because P1 and P11 are not that active here. P3 and P16 most active.
+[24th Jul]()
 
 ### Total cloud cover
 Date 4, quite similar to low-cloud cover with the exception that P1 and P16 don't stick out as much. Also P1 is much less active in the beginning as before.
+[6th Jun]()
 
 Date 5, quite similar to date 4.
+[18th Jul]()
 
 Date 6, quite similar to date 5.
+[24th Jul]()
 
 
 ### Cloud base height
 Date 4, P3 and P16 most active, followed by P1, P11, P12 and P15. P16 and P17 are also able to produce quite a lot spread later in the forecast.
+[6th Jun]()
 
 Date 5, most active: P1, P3, P11, P12, P13, P15 and P16. Also, all the rest are active in quite similar amounts to each other.
+[18th Jul]()
 
 Date 6, quite similar to previous date.
+[24th Jul]()
 
 ### Precipitation
 Date 4, most active: P1, P3, P11, P12, P15 and P16. Closely followed by P17 and P18.
+[6th Jun]()
 
 Date 5, most active: P3 and P12. Followed by P1, P11 and P15. Also active P6, P13, P16 and P18.
+[18th Jul]()
 
 Date 6, most active: P3 and P12. Followed by P1, P11 and P15. Also active P6, P13, P16 and P18.
+[24th Jul]()
 
 
 ### 2m temperature
 Date 4, dominated by P11. P3 also quite strong.
+[6th Jun]()
 
 Date 5, P12 producing the most spread in the shorter forecasts, then dominated by P11. 
+[18th Jul]()
 
 Date 6, P3 producing the most spread n the shorter forecasts. P3 in the medium range.
+[24th Jul]()
 
 ### 2m dew point temperature
 Date 4, P11 followed by P3.
+[6th Jun]()
 
 Date 5, P11 dominating.
+[18th Jul]()
 
 Date 6, P11 dominating.
+[24th Jul]()
 
 ### 10m wind speed
 Date 4, P11 most active. Followed by P3 and P17. P12, P15, P16 and P18 also close.
+[6th Jun]()
 
 Date 5, P11 most active. Quite similar to date 4.
+[18th Jul]()
 
 Date 6, P3, P11, P15 and P16 quite close. Also P18. P17 active towards the end of the forecast.
+[24th Jul]()
 
 ### Mean sea-level pressure
 Date 4, big difference between full set of SPP here originating from differences between the cycles in P17. In CY49 P17 more active, could be just difference in the predicted synoptic evolution? In any case, P17 dominating with smaller contributions from the rest.
+[6th Jun]()
 
 Date 5, most parameters active, a large initial jump in the spread. P17 on equal terms with P1, P3, P11, P12, P13 and P15.
+[18th Jul]()
 
 Date 6, P17 slightly more active than P3, P11, P12, P15 and P16.
+[24th Jul]()
 
 
 # Verification of MEPS physics and 91-levels with 19SPP and full EPS system
 
 The same dates were used to check differences between Harmonie CY46h1.1.2 that is almost identical to the version that most SPP tests were run and MEPS physics configuration planned for running CY46 in MEPS_preop. The most relevant switches are: 
 
-  'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
-  'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
-  'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
-
-  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
- 
-  'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
-
-  'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
+*   'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
+*  'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
+*  'LSCAWAREMF'  => '.TRUE.',        # activate scale awarness in the shallow convection (the scheme addapts -> deactivates exponentially for higher horizontal resolution)
+*  'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
+*  'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
+*  'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
 
