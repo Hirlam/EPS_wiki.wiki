@@ -225,6 +225,15 @@ The same dates were used to check differences between Harmonie CY46h1.1.2 that i
 
 The two setup display very similar spread and RMSE characteristics for all 6 case studies. Below is an example of cloud base height for one winter and one summer date.
 
-<img width="1200" height="800" alt="verif_Cbase_2025011112_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/4d6cbf4b-ae9d-4ba4-baa8-2b47d5b5aa4a" />
+<img width="1200" height="600" alt="verif_Cbase_2025011112_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/4d6cbf4b-ae9d-4ba4-baa8-2b47d5b5aa4a" />
 
 <img width="1200" height="600" alt="verif_Cbase_2025072412_cy46_uwc_def model cy46_meps_preop" src="https://github.com/user-attachments/assets/514a419d-ec15-4c7b-aa80-65290c7872ac" />
+
+## 2D maps of spread
+Taking a look at the spatial patterns of spread for precipitation (upper row) and low-level cloud cover (bottom row), similarly to the verification results the two CY46 setups are producing quite identical results. As probably expected, comparing these to the current operational MEPS running with CY43 (rightmost column), the differences are much more visible. Note that for the MEPS maps, the precip also contains solid state precipitation and for the cloud cover the shown field is likely total cloud cover instead of low-level. Likely because the field fetched from the thredds-archive fields is low-level cloud cover but the difference to the two CY46 runs is very substantial.
+
+<img width="4800" height="3000" alt="meps_sd_2025072412+24" src="https://github.com/user-attachments/assets/e62ddb39-4ee2-4e0a-9b2b-a2b71a72fb68" />
+
+The only notable difference between the two CY46 setups seems to be for precipitation in graupel form. The below figure shows spread for the three different precipitation phases (rain, snow and graupel) for the two CY46 setups (upper row UWC setup; lower row MEPS setup).
+
+<img width="4800" height="3000" alt="meps_sd_phase_2025012112+24" src="https://github.com/user-attachments/assets/5164fd83-a598-4ead-9882-e8a7829a721f" />
