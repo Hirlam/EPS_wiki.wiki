@@ -215,8 +215,10 @@ To be finished; below is a tar-package containing similar figures of bias for ea
 
 The largest deviations found in the biases was in the MSLP for SLWIND, shown below. Interestingly, SLWIND in CY49 seems to have the ensemble cluster closer in the winter cases, but increases the spread in bias for the 6th of June case.
 
+**Winter:**
 <img width="1200" height="800" alt="verif_Pmsl_2025011112__all_bias" src="https://github.com/user-attachments/assets/5fb1e02c-6cb7-4783-92ce-106495eef0c4" />
 
+**Summer:**
 <img width="1200" height="800" alt="verif_Pmsl_2025060612__all_bias" src="https://github.com/user-attachments/assets/c2754b22-b8b0-48b4-a141-38b1f0eb4cac" />
 
 Also, to showcase that this spread in bias is depended on the synoptic situation:
