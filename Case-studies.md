@@ -1,6 +1,6 @@
 # Synoptic situation 
 
-3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The CY46 version used was h1.1.1 and for CY49 the then (end of 2024) most recent dev-branch. The synoptic situations are presented through fields of 2m temperature (1st column), 2m relative humidity (2nd column), 10m wind speed (3rd column), and through an information packed 4th panel showing total cloud cover in shades of grey, liquid precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. Also the mean sea-level pressure contours are plotted in panels 1-3.
+3 winter and 3 summer forecast cases are presented here with the purpose of trying to better understand what parameter perturbations are active during what kind of a synoptic flow situation. Second objective here was to check are the perturbations giving similar response in CY46 and CY49. The CY46 version used was h1.1.1 and for CY49 the then most recent dev-branch (end of 2024). The synoptic situations are presented through fields of 2m temperature (1st column), 2m relative humidity (2nd column), 10m wind speed (3rd column), and through an information packed 4th panel showing total cloud cover in shades of grey, liquid precipitation in cyan-blue-scales, snow precipitation in shades of yellow-green and finally graupel in shades of pink. Also the mean sea-level pressure contours are plotted in panels 1-3.
 
 **Case #1:** Mostly clear skies throughout the forecast range, 2025011112+48h
 
@@ -34,7 +34,7 @@
 
 # Verification one perturbation at a time, CY46 vs CY49
 
-In the following, verification against point observations is presented. Note that the verification for CY49 for P15 and P16 was done in a model version where these perturbations were mistakenly removed from the code altogether.
+In the following, verification against point observations is presented. Note that the verification for CY49 for P15 and P16 was done in a model version where these perturbations were mistakenly removed from the code altogether, and the spread is therefore zero.
 
 ## Spread winter
 
@@ -209,10 +209,23 @@ Date 5, most parameters active, a large initial jump in the spread. P17 on equal
 Date 6, P17 slightly more active than P3, P11, P12, P15 and P16.
 [24th Jul](https://fmi100-my.sharepoint.com/:i:/g/personal/pirkka_ollinaho_fmi_fi/IQAES6Xtt1LWSogvv7qgRYnEATC22dLwEsGGTPfdFu_nqNk?e=bZLLHh)
 
+## Bias
+To be finished; below is a tar-package containing similar figures of bias for each date. These need to be improved as they do not now show the control member bias. Need instructions from Andrew on how to do this so this will be updated after the summer. The point here is to check that is the increased spread coming from large bias deviations or not, and if the member biases are "well behaving" and centering around the control forecast.
+[tgz](https://fmi100-my.sharepoint.com/:u:/g/personal/pirkka_ollinaho_fmi_fi/IQCjKjhHLasqT5viqNzq1diUATmLifEWerhy86ixmxcyRxo?e=nquNbf)
+
+The largest deviations found in the biases was in the MSLP for SLWIND, shown below. Interestingly, SLWIND in CY49 seems to have the ensemble cluster closer in the winter cases, but increases the spread in bias for the 6th of June case.
+
+<img width="1200" height="800" alt="verif_Pmsl_2025011112__all_bias" src="https://github.com/user-attachments/assets/5fb1e02c-6cb7-4783-92ce-106495eef0c4" />
+
+<img width="1200" height="800" alt="verif_Pmsl_2025060612__all_bias" src="https://github.com/user-attachments/assets/c2754b22-b8b0-48b4-a141-38b1f0eb4cac" />
+
+Also, to showcase that this spread in bias is depended on the synoptic situation:
+
+<img width="1200" height="800" alt="verif_Pmsl_2025072412__all_bias" src="https://github.com/user-attachments/assets/19aa2bfd-9b3a-4dfa-9e82-b2d635e41d0a" />
 
 # Verification of MEPS physics and 91-levels with 19SPP and full EPS system
 
-The same dates were used to check differences between Harmonie CY46h1.1.2 that is almost identical to the version that most SPP tests were run and MEPS physics configuration planned for running CY46 in MEPS_preop. The most relevant switches are: 
+The same dates were used to check differences between Harmonie CY46h1.1.2 that is almost identical to the version that most SPP tests were run and MEPS physics configuration planned for running CY46 in MEPS_preop. The relevant physics switches are: 
 
 * 'LMIXUV'      => '.TRUE.',        #  Activate effects of momentum mixing in the m´boundary-layer in the shallow convection scheme 
 * 'LTOTPRECL'   => '.TRUE.',        # effects of adding (advecting) evaporation from precipitation in the shallow convection scheme 
@@ -220,6 +233,8 @@ The same dates were used to check differences between Harmonie CY46h1.1.2 that i
 * 'LWTHRESHMOIST'  => '.TRUE.',        # deactivate moist convection parameterization when ortogonal (vertical velocity) is high (idication for resolved convection by model)
 * 'LSUBEVAP'  => '.TRUE.',                # deactivate moist convection parameterization when subgrid evaporation exists  (idication for precipitation in model)
 * 'LDRYMFREDUC'  => '.TRUE.',     # reduce the dry convection parameterization when above is met 
+
+In addition, the MEPS-setup is ran with 91 vertical levels.
 
 ## Verification results
 
@@ -237,3 +252,6 @@ Taking a look at the spatial patterns of spread for precipitation (upper row) an
 The only notable difference between the two CY46 setups seems to be for precipitation in graupel form. The below figure shows spread for the three different precipitation phases (rain, snow and graupel) for the two CY46 setups (upper row UWC setup; lower row MEPS setup). My assumption is that MEPS setup has more graup phase precipitation present and has more spread because of that.
 
 <img width="1200" height="500" alt="meps_sd_phase_2025012112+24" src="https://github.com/user-attachments/assets/5164fd83-a598-4ead-9882-e8a7829a721f" />
+
+## Conclusion
+Running CY46 with 91-levels and MEPS physics configuration results in pretty much the same results as running CY46 h1.1.2 with default "UWC" setup.
