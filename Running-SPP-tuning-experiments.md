@@ -107,7 +107,7 @@ SPP perturbations in development phase (not in repository):
 
 ### A note on the most problematic field, cclow
 
-Low-level cloud cover was the most tricky to get bias neutral of all the fields. My notes on why the final values for the distributions were chosen:
+Low-level cloud cover was the most tricky to get bias neutral of all the fields. Notes on why the final values for the distributions were chosen:
 
 * P5 - tuned helps a bit, still a bit problematic for +9/12h and +21/24h
 * P6 – smallish degradation +6h, improves +18
