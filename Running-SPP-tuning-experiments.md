@@ -105,6 +105,23 @@ SPP perturbations in development phase (not in repository):
 | P21: `LPERT_RZNUC2` |    1     | parameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over sea | Inger-Lise |
 | P22: `LPERT_ALPHA2` |     1    | parameter that controls the shape of the generalised gamma distribution used to compute the cloud droplet size distribution over land | Inger-Lise |
 
+### A note on the most problematic field, cclow
+
+Low-level cloud cover was the most tricky to get bias neutral of all the fields. My notes on why the final values for the distributions were chosen:
+
+* P5 - tuned helps a bit, still a bit problematic for +9/12h and +21/24h
+* P6 – smallish degradation +6h, improves +18
+* P7 - ok(eish)
+* P8 – smallish problem with +21/24h
+* P9 - ok(eish)
+* P10 - ok
+* P11 – problematic for fc hours 6/9/12/18/21
+* P12 – problematic for fc hours 9/12/18/21/24
+* P17 – very problematic for fc hours 21/24, in part causes the single big outlier for +6-12h
+* P18 – helps in pulling the ensemble towards control (increasing clouds) at 12/15/21/24
+* P19 – ok 
+* P20 – fc hours 18-24 most problematic
+
 ### Links to presentations with results after tuning is finished:
 
 | Parameter    | Link      | Mostly affects (weather parameter)|
